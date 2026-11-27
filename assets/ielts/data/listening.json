@@ -577,6 +577,316 @@
         ],
         "answerIndex": 0
       }
+    },
+    {
+      "id": "ielts_list_09",
+      "moduleId": "ielts_part1_2",
+      "level": "b1",
+      "title": "Part 1: Hotel Booking & Airport Shuttle",
+      "titleNepali": "भाग १: होटल बुकिङ र एयरपोर्ट शटल",
+      "lines": [
+        {
+          "speaker": "Receptionist",
+          "text": "Good afternoon, Riverside Hotel. How may I help you today?",
+          "ne": "शुभ दिउँसो, रिभरसाइड होटल। आज म तपाईंलाई कसरी सहयोग गर्न सक्छु?",
+          "en": "Good afternoon, Riverside Hotel. How may I help you today?"
+        },
+        {
+          "speaker": "Guest",
+          "text": "I would like to book a double room for three nights starting on the fourteenth of October.",
+          "ne": "म अक्टोबर १४ बाट सुरु गरी तीन रातको लागि डबल रुम बुक गर्न चाहन्छु।",
+          "en": "I would like to book a double room for three nights starting on the fourteenth of October."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Certainly. A standard double is ninety-five pounds per night, including breakfast and the airport shuttle.",
+          "ne": "अवश्य। सामान्य डबल रुम प्रति रात ९५ पाउन्ड हो, जसमा बिहानको खाजा र एयरपोर्ट शटल समावेश छ।",
+          "en": "Certainly. A standard double is ninety-five pounds per night, including breakfast and the airport shuttle."
+        },
+        {
+          "speaker": "Guest",
+          "text": "That sounds great. Could I request a quiet room away from the main road?",
+          "ne": "यो राम्रो लाग्यो। के म मुख्य सडकबाट टाढा शान्त कोठा अनुरोध गर्न सक्छु?",
+          "en": "That sounds great. Could I request a quiet room away from the main road?"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "How many nights does the guest want to stay?",
+          "promptNepali": "पाहुना कति रात बस्न चाहन्छन्?",
+          "options": [
+            {
+              "en": "Two nights",
+              "ne": "दुई रात"
+            },
+            {
+              "en": "Three nights",
+              "ne": "तीन रात"
+            },
+            {
+              "en": "Four nights",
+              "ne": "चार रात"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "prompt": "What is included in the ninety-five pound rate?",
+          "promptNepali": "९५ पाउन्डको दरमा के समावेश छ?",
+          "options": [
+            {
+              "en": "Dinner and parking",
+              "ne": "रातिको खाना र पार्किङ"
+            },
+            {
+              "en": "Breakfast and airport shuttle",
+              "ne": "बिहानको खाजा र एयरपोर्ट शटल"
+            },
+            {
+              "en": "Spa access only",
+              "ne": "स्पा मात्र"
+            }
+          ],
+          "answerIndex": 1
+        }
+      ],
+      "blank": {
+        "lineIndex": 2,
+        "options": [
+          "breakfast",
+          "lunch",
+          "dinner"
+        ],
+        "answerIndex": 0
+      }
+    },
+    {
+      "id": "ielts_list_10",
+      "moduleId": "ielts_part1_2",
+      "level": "b1",
+      "title": "Part 2: City Museum Orientation",
+      "titleNepali": "भाग २: सिटी म्युजियम जानकारी",
+      "lines": [
+        {
+          "speaker": "Guide",
+          "text": "Welcome to the City History Museum. Before we begin, please store large backpacks in the free lockers on the ground floor.",
+          "ne": "सिटी हिस्ट्री म्युजियममा स्वागत छ। सुरु गर्नुअघि कृपया ठूला झोलाहरू भुइँतलाको निःशुल्क लकरमा राख्नुहोस्।",
+          "en": "Welcome to the City History Museum. Before we begin, please store large backpacks in the free lockers on the ground floor."
+        },
+        {
+          "speaker": "Guide",
+          "text": "Photography without flash is allowed in the permanent galleries, but no cameras are permitted in the special exhibition hall.",
+          "ne": "स्थायी ग्यालरीमा फ्ल्याश बिना फोटो खिच्न पाइन्छ, तर विशेष प्रदर्शनी हलमा क्यामेरा निषेध छ।",
+          "en": "Photography without flash is allowed in the permanent galleries, but no cameras are permitted in the special exhibition hall."
+        },
+        {
+          "speaker": "Guide",
+          "text": "The rooftop cafe closes at four thirty, half an hour before the museum doors shut.",
+          "ne": "छतको क्याफे साढे चार बजे बन्द हुन्छ, जुन म्युजियम बन्द हुनुभन्दा आधा घण्टा अघि हो।",
+          "en": "The rooftop cafe closes at four thirty, half an hour before the museum doors shut."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Where are the free lockers located?",
+          "promptNepali": "निःशुल्क लकरहरू कहाँ छन्?",
+          "options": [
+            {
+              "en": "On the ground floor",
+              "ne": "भुइँतलामा"
+            },
+            {
+              "en": "On the rooftop",
+              "ne": "छतमा"
+            },
+            {
+              "en": "Inside the special hall",
+              "ne": "विशेष हलभित्र"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "prompt": "What time does the museum close?",
+          "promptNepali": "म्युजियम कति बजे बन्द हुन्छ?",
+          "options": [
+            {
+              "en": "4:00 PM",
+              "ne": "दिउँसो ४:००"
+            },
+            {
+              "en": "4:30 PM",
+              "ne": "दिउँसो ४:३०"
+            },
+            {
+              "en": "5:00 PM",
+              "ne": "साँझ ५:००"
+            }
+          ],
+          "answerIndex": 2
+        }
+      ],
+      "blank": {
+        "lineIndex": 1,
+        "options": [
+          "flash",
+          "tripod",
+          "zoom"
+        ],
+        "answerIndex": 0
+      }
+    },
+    {
+      "id": "ielts_list_11",
+      "moduleId": "ielts_part3_4",
+      "level": "b2",
+      "title": "Part 3: Dissertation Research Plan",
+      "titleNepali": "भाग ३: शोधपत्र अनुसन्धान योजना",
+      "lines": [
+        {
+          "speaker": "Tutor",
+          "text": "Your literature review is thorough, Maya, but your sample size of fifteen interviews is too small for statistical analysis.",
+          "ne": "तिम्रो साहित्य समीक्षा विस्तृत छ माया, तर १५ अन्तर्वार्ताको नमूना संख्या तथ्याङ्कीय विश्लेषणका लागि धेरै सानो छ।",
+          "en": "Your literature review is thorough, Maya, but your sample size of fifteen interviews is too small for statistical analysis."
+        },
+        {
+          "speaker": "Student",
+          "text": "I see. Should I send an online questionnaire to two hundred students and keep the interviews for deeper insights?",
+          "ne": "बुझें। के मैले २०० विद्यार्थीलाई अनलाइन प्रश्नावली पठाएर गहिरो बुझाइका लागि अन्तर्वार्ता राखौं?",
+          "en": "I see. Should I send an online questionnaire to two hundred students and keep the interviews for deeper insights?"
+        },
+        {
+          "speaker": "Tutor",
+          "text": "That mixed-methods approach is much stronger. Make sure you submit the ethics form before collecting any responses.",
+          "ne": "यो मिश्रित विधि धेरै बलियो हुन्छ। कुनै पनि प्रतिक्रिया सङ्कलन गर्नुअघि नैतिकता फारम बुझाउन नबिर्सिनु।",
+          "en": "That mixed-methods approach is much stronger. Make sure you submit the ethics form before collecting any responses."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What weakness does the tutor identify in Maya's plan?",
+          "promptNepali": "शिक्षकले मायाको योजनामा के कमजोरी औंल्याए?",
+          "options": [
+            {
+              "en": "The literature review is too short",
+              "ne": "साहित्य समीक्षा धेरै छोटो छ"
+            },
+            {
+              "en": "The sample size is too small",
+              "ne": "नमूना संख्या धेरै सानो छ"
+            },
+            {
+              "en": "The topic is too broad",
+              "ne": "विषय धेरै फराकिलो छ"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "prompt": "What must Maya submit before collecting data?",
+          "promptNepali": "डाटा सङ्कलन गर्नुअघि मायाले के बुझाउनुपर्छ?",
+          "options": [
+            {
+              "en": "The ethics form",
+              "ne": "नैतिकता फारम"
+            },
+            {
+              "en": "The final bibliography",
+              "ne": "अन्तिम सन्दर्भ सूची"
+            },
+            {
+              "en": "A budget sheet",
+              "ne": "बजेट पाना"
+            }
+          ],
+          "answerIndex": 0
+        }
+      ],
+      "blank": {
+        "lineIndex": 2,
+        "options": [
+          "ethics",
+          "travel",
+          "library"
+        ],
+        "answerIndex": 0
+      }
+    },
+    {
+      "id": "ielts_list_12",
+      "moduleId": "ielts_part3_4",
+      "level": "b2",
+      "title": "Part 4: Microplastics in Ocean Ecosystems",
+      "titleNepali": "भाग ४: समुद्री पारिस्थितिकीमा माइक्रोप्लास्टिक",
+      "lines": [
+        {
+          "speaker": "Lecturer",
+          "text": "Microplastics are plastic fragments smaller than five millimetres that enter the ocean from packaging waste and synthetic textiles.",
+          "ne": "माइक्रोप्लास्टिक ५ मिलिमिटरभन्दा साना प्लास्टिकका टुक्रा हुन् जुन प्याकेजिङ फोहोर र कृत्रिम कपडाबाट समुद्रमा पुग्छन्।",
+          "en": "Microplastics are plastic fragments smaller than five millimetres that enter the ocean from packaging waste and synthetic textiles."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "Because plankton mistake these particles for food, microplastics accumulate rapidly up the marine food chain.",
+          "ne": "प्लान्क्टनले यी कणहरूलाई खाना ठानेर खाने भएकाले माइक्रोप्लास्टिक समुद्री खाद्य शृङ्खलामा छिट्टै जम्मा हुन्छ।",
+          "en": "Because plankton mistake these particles for food, microplastics accumulate rapidly up the marine food chain."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "Installing microfibre filters in domestic washing machines could prevent hundreds of tonnes of fibres from reaching rivers each year.",
+          "ne": "घरेलु वासिङ मेसिनमा माइक्रोफाइबर फिल्टर जडान गर्नाले हरेक वर्ष सयौं टन रेसा नदीमा पुग्नबाट रोक्न सकिन्छ।",
+          "en": "Installing microfibre filters in domestic washing machines could prevent hundreds of tonnes of fibres from reaching rivers each year."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "How large are microplastics according to the lecture?",
+          "promptNepali": "व्याख्यान अनुसार माइक्रोप्लास्टिक कति साना हुन्छन्?",
+          "options": [
+            {
+              "en": "Smaller than five millimetres",
+              "ne": "पाँच मिलिमिटरभन्दा साना"
+            },
+            {
+              "en": "Smaller than five centimetres",
+              "ne": "पाँच सेन्टिमिटरभन्दा साना"
+            },
+            {
+              "en": "Larger than ten millimetres",
+              "ne": "दश मिलिमिटरभन्दा ठूला"
+            }
+          ],
+          "answerIndex": 0
+        },
+        {
+          "prompt": "What practical solution does the lecturer mention?",
+          "promptNepali": "प्रवक्ताले कुन व्यावहारिक समाधान उल्लेख गरे?",
+          "options": [
+            {
+              "en": "Banning fishing boats",
+              "ne": "माछा मार्ने डुङ्गा प्रतिबन्ध"
+            },
+            {
+              "en": "Adding filters to washing machines",
+              "ne": "वासिङ मेसिनमा फिल्टर जडान"
+            },
+            {
+              "en": "Freezing river water",
+              "ne": "नदीको पानी जमाउने"
+            }
+          ],
+          "answerIndex": 1
+        }
+      ],
+      "blank": {
+        "lineIndex": 2,
+        "options": [
+          "filters",
+          "heaters",
+          "motors"
+        ],
+        "answerIndex": 0
+      }
     }
   ]
 }
