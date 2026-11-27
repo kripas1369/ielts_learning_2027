@@ -4,7 +4,7 @@
 /// (`version: name+build`).
 abstract final class AppInfo {
   static const versionName = '1.0.0';
-  static const buildNumber = '1';
+  static const buildNumber = '2';
   static const versionLabel = '$versionName+$buildNumber';
   static const contentVersion = 'ielts.1';
   static const brandName = 'IELTS Learning 2027';
