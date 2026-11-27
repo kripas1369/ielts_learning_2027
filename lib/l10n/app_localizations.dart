@@ -2592,13 +2592,13 @@ abstract class AppL10n {
   /// No description provided for @settingsPrivacyBody.
   ///
   /// In en, this message translates to:
-  /// **'This app stores your study progress locally on your device. No account is required. We do not sell your data. Optional study reminders use local notifications on your device. We do not collect analytics.\n\nThe free version shows Google AdMob ads (banners, occasional full-screen ads, and optional rewarded videos to unlock practice mocks). Ad partners may process device and advertising identifiers under their policies. Purchasing premium (when available) removes ads.\n\nFull privacy policy: https://kripas1369.github.io/ielts-learning-2027-legal/privacy.html\nContact: kripask50@gmail.com'**
+  /// **'This app stores your study progress locally on your device. No account is required. We do not sell your data. Optional study reminders use local notifications on your device. We do not collect analytics. Speaking practice uses your device\'s speech recognition (Google or Apple) to turn your voice into text.\n\nThe free version shows Google AdMob ads (banners, occasional full-screen ads, and optional rewarded videos to unlock practice mocks). Ad partners may process device and advertising identifiers under their policies. Purchasing premium (when available) removes ads.\n\nFull privacy policy: https://kripas1369.github.io/ielts-learning-2027-legal/privacy.html\nContact: kripask50@gmail.com'**
   String get settingsPrivacyBody;
 
   /// No description provided for @settingsTermsBody.
   ///
   /// In en, this message translates to:
-  /// **'This is an independent study tool, not an official government application. Content is for practice only.\n\nFull terms: https://kripas1369.github.io/ielts-learning-2027-legal/terms.html\nContact: kripask50@gmail.com'**
+  /// **'This is an independent study tool. It is not affiliated with or endorsed by IELTS, the British Council, IDP, or Cambridge University Press & Assessment. Content is for practice only and does not guarantee any exam result.\n\nFull terms: https://kripas1369.github.io/ielts-learning-2027-legal/terms.html\nContact: kripask50@gmail.com'**
   String get settingsTermsBody;
 
   /// No description provided for @artTitle.

@@ -214,7 +214,7 @@
 		<key>NSMicrophoneUsageDescription</key>
 		<string>IELTS Learning 2027 uses the microphone so you can practise IELTS Speaking in English and get feedback.</string>
 		<key>NSSpeechRecognitionUsageDescription</key>
-		<string>IELTS Learning 2027 converts your spoken English into text to check your IELTS Speaking practice. Recognition runs on the device when supported.</string>
+		<string>IELTS Learning 2027 converts your spoken English into text with Apple speech recognition to check your IELTS Speaking practice.</string>
 		<key>NSSpeechSynthesisUsageDescription</key>
 		<string>IELTS Learning 2027 uses on-device text-to-speech so you can hear English pronunciation while you study.</string>
 		<key>NSUserTrackingUsageDescription</key>
@@ -251,8 +251,6 @@
 		<key>UISupportedInterfaceOrientations</key>
 		<array>
 			<string>UIInterfaceOrientationPortrait</string>
-			<string>UIInterfaceOrientationLandscapeLeft</string>
-			<string>UIInterfaceOrientationLandscapeRight</string>
 		</array>
 		<key>UISupportedInterfaceOrientations~ipad</key>
 		<array>

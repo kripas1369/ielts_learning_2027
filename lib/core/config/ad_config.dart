@@ -4,9 +4,9 @@ import 'package:flutter/foundation.dart';
 
 /// AdMob IDs and feature switches for IELTS Learning 2027.
 ///
-/// Defaults to Google **test** unit IDs so debug/review never violate policy.
-/// Pass `--dart-define=ADS_ENABLED=true --dart-define=ADMOB_USE_PROD=true`
-/// along with the IELTS Learning 2027 AdMob IDs via `--dart-define`:
+/// Debug builds use Google **test** unit IDs; release builds use the
+/// IELTS Learning 2027 production IDs below. Any ID can be overridden via
+/// `--dart-define`:
 /// - `ADMOB_ANDROID_APP_ID`, `ADMOB_IOS_APP_ID`
 /// - `ADMOB_ANDROID_BANNER_ID`, `ADMOB_IOS_BANNER_ID`
 /// - `ADMOB_ANDROID_INTERSTITIAL_ID`, `ADMOB_IOS_INTERSTITIAL_ID`
@@ -17,9 +17,11 @@ abstract final class AdConfig {
     defaultValue: true,
   );
 
+  /// Release builds serve live ads; debug/profile builds use Google test IDs
+  /// so tapping ads during development never violates AdMob policy.
   static const useProd = bool.fromEnvironment(
     'ADMOB_USE_PROD',
-    defaultValue: false,
+    defaultValue: kReleaseMode,
   );
 
   /// Unlock duration after a rewarded ad.

@@ -34,7 +34,7 @@
         <meta-data
             android:name="flutterEmbedding"
             android:value="2" />
-        <!-- Google AdMob App ID — Google official test ID until IELTS Learning 2027 AdMob app is created -->
+        <!-- Google AdMob App ID: IELTS Learning 2027 Android -->
         <meta-data
             android:name="com.google.android.gms.ads.APPLICATION_ID"
             android:value="ca-app-pub-9127715515165521~9003534572"/>

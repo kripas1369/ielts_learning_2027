@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'app_root.dart';
@@ -15,6 +16,9 @@ import 'data/sources/content_loader.dart';
 /// degrade gracefully, and [runApp] is reached even if init partially fails.
 Future<void> bootstrap() async {
   WidgetsFlutterBinding.ensureInitialized();
+  unawaited(
+    SystemChrome.setPreferredOrientations(const [DeviceOrientation.portraitUp]),
+  );
 
   final notifications = NotificationService();
   final contentLoader = ContentLoader();
