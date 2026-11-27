@@ -308,7 +308,11 @@ class AdService {
     }
 
     final ad = _rewarded ?? await preloadRewarded();
-    if (ad == null) return false;
+    if (ad == null) {
+      // Rewarded video unavailable — show an interstitial ad instead so the
+      // learner gets an ad and unlocks the content without a "not ready" error.
+      return _fallbackInterstitialUnlock(contentId);
+    }
 
     final completer = Completer<bool>();
     var earned = false;
@@ -345,8 +349,21 @@ class AdService {
       debugPrint('showRewardedUnlock error: $error\n$stack');
       ad.dispose();
       unawaited(preloadRewarded());
-      return false;
+      return _fallbackInterstitialUnlock(contentId);
     }
+  }
+
+  /// Fallback when a rewarded video ad isn't available: show an interstitial
+  /// ad and grant the same 1-hour unlock once it finishes.
+  Future<bool> _fallbackInterstitialUnlock(String contentId) async {
+    final showed = await showInterstitial(
+      timeout: const Duration(seconds: 6),
+    );
+    if (showed) {
+      await unlockStore.unlock(contentId);
+      return true;
+    }
+    return false;
   }
 
   bool isContentUnlocked(String contentId) => unlockStore.isUnlocked(contentId);
