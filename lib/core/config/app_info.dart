@@ -23,10 +23,7 @@ abstract final class AppInfo {
   // app.ieltslearning2027.prep.
   static const androidStoreUrl =
       'https://play.google.com/store/apps/details?id=app.ieltslearning2027.prep';
-  // TODO(launch): replace with https://apps.apple.com/app/id<NUMERIC_ID> once
-  // the iOS app is created in App Store Connect (bundle app.ieltslearning2027.prep).
-  // Also verify the store links on the legal/website pages.
-  static const iosStoreUrl =
-      'https://apps.apple.com/search?term=IELTS+Learning+2027';
+  // App Store Connect Apple ID. Verify the link once the app is approved.
+  static const iosStoreUrl = 'https://apps.apple.com/app/id6840021920';
   static const supportEmail = 'kripask50@gmail.com';
 }
