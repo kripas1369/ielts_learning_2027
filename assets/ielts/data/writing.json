@@ -1,0 +1,394 @@
+{
+  "templates": [
+    {
+      "id": "ielts_task2_education",
+      "level": "b2",
+      "formal": true,
+      "title": "Task 2 Essay: Free University Education",
+      "titleNepali": "Task 2 निबन्ध: निःशुल्क विश्वविद्यालय शिक्षा",
+      "situation": "Some people believe that university education should be free for all students, while others argue that students should pay tuition fees. Discuss both views and give your own opinion (at least 250 words in the real exam; write a focused 120–280 word response here).",
+      "situationNepali": "कोही विश्वविद्यालय शिक्षा सबैका लागि निःशुल्क हुनुपर्छ भन्छन् भने कोही विद्यार्थीले शुल्क तिर्नुपर्छ भन्छन्। दुवै पक्षको चर्चा गरी आफ्नो धारणा लेख्नुहोस्।",
+      "greetings": [],
+      "closings": [],
+      "required": [
+        [
+          "tuition",
+          "fee",
+          "fees",
+          "free",
+          "cost"
+        ],
+        [
+          "student",
+          "students",
+          "university",
+          "education"
+        ],
+        [
+          "opinion",
+          "believe",
+          "view",
+          "argue",
+          "conclude"
+        ]
+      ],
+      "connectors": [
+        "however",
+        "although",
+        "furthermore",
+        "moreover",
+        "therefore",
+        "consequently",
+        "nevertheless",
+        "in conclusion",
+        "on the other hand"
+      ],
+      "minConnectors": 2,
+      "minWords": 120,
+      "maxWords": 320,
+      "forbiddenPattern": "\\b(gonna|wanna|kinda|lol|u)\\b",
+      "modelAnswer": "Whether higher education should be funded entirely by the state is a widely debated issue. On the one hand, making university free removes financial barriers for talented students from low-income backgrounds, which promotes social mobility and creates a more skilled workforce. On the other hand, tuition fees help universities maintain high research standards and modern facilities without placing an excessive burden on taxpayers. However, when debt becomes overwhelming, many young graduates delay buying homes or starting businesses. In my opinion, a balanced approach works best: governments should offer full scholarships to disadvantaged students while asking high-income families to contribute a modest share. In conclusion, targeted public funding protects equal opportunity while keeping universities financially sustainable."
+    },
+    {
+      "id": "ielts_task1_gt_complaint",
+      "level": "b1",
+      "formal": true,
+      "title": "GT Task 1 Formal Letter: Noise Complaint to Landlord",
+      "titleNepali": "GT Task 1 औपचारिक पत्र: घरधनीलाई आवाजको गुनासो",
+      "situation": "You live in a rented apartment and recent construction next door has disturbed your studies. Write a formal letter to your landlord explaining the problem, how it affects you, and what action you would like taken.",
+      "situationNepali": "तपाईं भाडाको फ्ल्याटमा बस्नुहुन्छ र छेउको निर्माण कार्यले पढाइमा बाधा पुर्‍याएको छ। समस्या, यसको असर र चाहेको समाधान उल्लेख गर्दै घरधनीलाई औपचारिक पत्र लेख्नुहोस्।",
+      "greetings": [
+        "dear mr",
+        "dear ms",
+        "dear sir",
+        "dear madam",
+        "dear landlord"
+      ],
+      "closings": [
+        "yours sincerely",
+        "yours faithfully",
+        "kind regards",
+        "sincerely"
+      ],
+      "required": [
+        [
+          "noise",
+          "construction",
+          "loud",
+          "disturb"
+        ],
+        [
+          "study",
+          "work",
+          "sleep",
+          "concentrate"
+        ],
+        [
+          "please",
+          "request",
+          "resolve",
+          "action",
+          "schedule"
+        ]
+      ],
+      "connectors": [
+        "however",
+        "moreover",
+        "therefore",
+        "although",
+        "consequently",
+        "furthermore"
+      ],
+      "minConnectors": 1,
+      "minWords": 100,
+      "maxWords": 240,
+      "forbiddenPattern": "\\b(hey|hi|gonna|wanna|cheers)\\b",
+      "modelAnswer": "Dear Mr. Sharma,\n\nI am writing to express my concern regarding the persistent construction noise coming from the property adjacent to Apartment 4B. Over the past two weeks, heavy drilling has started before 7:00 a.m. and continued into the evening. Consequently, it has become extremely difficult for me to concentrate on my exam preparation and get adequate rest. Although I understand that maintenance work is sometimes necessary, the current hours appear to exceed local residential guidelines. I would therefore appreciate it if you could contact the building manager to confirm permitted working hours and let me know when the project is expected to finish.\n\nYours sincerely,\nAarav Karki"
+    },
+    {
+      "id": "ielts_task1_ac_line",
+      "level": "b2",
+      "formal": true,
+      "title": "Academic Task 1 · Line Graph: Renewable Energy",
+      "titleNepali": "Academic Task 1 · लाइन ग्राफ: नवीकरणीय ऊर्जा",
+      "situation": "Summarise the main trends in renewable electricity share across three countries from 2000 to 2025. Include an overview and key comparisons (120–220 words).",
+      "situationNepali": "सन् २००० देखि २०२५ सम्म तीन देशमा नवीकरणीय बिजुलीको हिस्साको मुख्य प्रवृत्ति र तुलना संक्षेपमा लेख्नुहोस्।",
+      "greetings": [],
+      "closings": [],
+      "required": [
+        [
+          "overall",
+          "overview",
+          "trend",
+          "increase",
+          "rose",
+          "grew"
+        ],
+        [
+          "renewable",
+          "energy",
+          "electricity",
+          "share",
+          "percent"
+        ],
+        [
+          "2000",
+          "2025",
+          "period",
+          "years"
+        ]
+      ],
+      "connectors": [
+        "overall",
+        "however",
+        "whereas",
+        "while",
+        "in contrast",
+        "meanwhile",
+        "similarly"
+      ],
+      "minConnectors": 2,
+      "minWords": 110,
+      "maxWords": 240,
+      "forbiddenPattern": "\\b(gonna|wanna|kinda|lol|u|i think)\\b",
+      "modelAnswer": "The line graph illustrates the proportion of electricity generated from renewable sources in three countries between 2000 and 2025. Overall, all three nations recorded an upward trend over the 25-year period, although the pace of growth varied significantly. In 2000, Country A started highest at 28%, whereas Country B and Country C stood at 15% and 8% respectively. By 2015, Country A rose steadily to 45%, while Country B experienced a sharp surge to 42% following major wind-power investments. In contrast, Country C grew more gradually, reaching 22% in 2015 before accelerating to 38% by 2025. At the end of the period, Country A remained the leader at 62%, followed closely by Country B at 58%."
+    },
+    {
+      "id": "ielts_task1_ac_process",
+      "level": "b2",
+      "formal": true,
+      "title": "Academic Task 1 · Process: Plastic Bottle Recycling",
+      "titleNepali": "Academic Task 1 · प्रक्रिया: प्लास्टिक बोतल रिसाइकलिङ",
+      "situation": "Describe the main stages in recycling used plastic bottles into new consumer products. Use passive voice and sequence linkers (120–220 words).",
+      "situationNepali": "प्रयोग भएका प्लास्टिक बोतलहरूलाई नयाँ उत्पादनमा पुनर्चक्रण गर्ने मुख्य चरणहरू passive voice प्रयोग गरी वर्णन गर्नुहोस्।",
+      "greetings": [],
+      "closings": [],
+      "required": [
+        [
+          "overall",
+          "stages",
+          "process",
+          "steps"
+        ],
+        [
+          "sorted",
+          "washed",
+          "crushed",
+          "melted",
+          "collected"
+        ],
+        [
+          "pellets",
+          "products",
+          "bottles",
+          "plastic"
+        ]
+      ],
+      "connectors": [
+        "overall",
+        "first",
+        "next",
+        "then",
+        "after",
+        "subsequently",
+        "finally"
+      ],
+      "minConnectors": 2,
+      "minWords": 110,
+      "maxWords": 240,
+      "forbiddenPattern": "\\b(gonna|wanna|lol|u)\\b",
+      "modelAnswer": "The diagram illustrates how used plastic bottles are recycled into new products. Overall, the circular process consists of six main stages, beginning with household collection and ending with the manufacture of new items. First, discarded bottles are placed in recycling bins and transported by lorry to a sorting centre. Next, they are sorted by colour and material before being compressed into large blocks. Subsequently, the blocks are crushed into small flakes and thoroughly washed to remove labels and impurities. After drying, the clean flakes are melted and formed into uniform plastic pellets. Finally, these pellets are heated and moulded into new bottles, fibres, or containers."
+    },
+    {
+      "id": "ielts_task2_remote_work",
+      "level": "b2",
+      "formal": true,
+      "title": "Task 2 · Opinion Essay: Remote Work vs Office",
+      "titleNepali": "Task 2 · विचार निबन्ध: रिमोट काम बनाम कार्यालय",
+      "situation": "Many companies now allow employees to work from home permanently. Do the advantages of remote work outweigh the disadvantages? (140–280 words).",
+      "situationNepali": "धेरै कम्पनीहरूले कर्मचारीलाई घरबाटै काम गर्न दिन्छन्। के रिमोट कामका फाइदाहरू बेफाइदाभन्दा बढी छन्?",
+      "greetings": [],
+      "closings": [],
+      "required": [
+        [
+          "remote",
+          "home",
+          "office",
+          "employees",
+          "work"
+        ],
+        [
+          "advantage",
+          "advantages",
+          "benefit",
+          "disadvantage",
+          "outweigh"
+        ],
+        [
+          "opinion",
+          "believe",
+          "conclude",
+          "conclusion"
+        ]
+      ],
+      "connectors": [
+        "however",
+        "moreover",
+        "furthermore",
+        "although",
+        "consequently",
+        "on the other hand",
+        "in conclusion"
+      ],
+      "minConnectors": 2,
+      "minWords": 120,
+      "maxWords": 300,
+      "forbiddenPattern": "\\b(gonna|wanna|kinda|lol|u)\\b",
+      "modelAnswer": "Permanent remote work has become increasingly common across modern industries. In my opinion, its advantages clearly outweigh the drawbacks when organisations maintain clear communication. Firstly, working from home eliminates daily commuting, saving employees hours each week and reducing urban traffic emissions. Moreover, flexible schedules allow parents and carers to balance family responsibilities with professional productivity. On the other hand, prolonged isolation can weaken team cohesion and slow down mentoring for junior staff. However, these challenges can be minimised through regular video check-ins and occasional in-person workshops. In conclusion, remote work delivers substantial gains in wellbeing and efficiency that far exceed its manageable social limitations."
+    },
+    {
+      "id": "ielts_task2_traffic",
+      "level": "b2",
+      "formal": true,
+      "title": "Task 2 · Problem & Solution: Urban Traffic",
+      "titleNepali": "Task 2 · समस्या र समाधान: शहरी ट्राफिक जाम",
+      "situation": "Traffic congestion is worsening in major cities worldwide. What are the main causes of this problem, and what practical solutions can governments implement?",
+      "situationNepali": "ठूला सहरहरूमा ट्राफिक जाम बढ्दै गएको छ। यसको मुख्य कारण र सरकारका व्यावहारिक समाधानहरू के हुन्?",
+      "greetings": [],
+      "closings": [],
+      "required": [
+        [
+          "traffic",
+          "congestion",
+          "cars",
+          "cities",
+          "roads"
+        ],
+        [
+          "cause",
+          "causes",
+          "reason",
+          "population",
+          "commuters"
+        ],
+        [
+          "solution",
+          "solutions",
+          "public transport",
+          "government",
+          "invest"
+        ]
+      ],
+      "connectors": [
+        "however",
+        "therefore",
+        "furthermore",
+        "consequently",
+        "for example",
+        "in conclusion"
+      ],
+      "minConnectors": 2,
+      "minWords": 120,
+      "maxWords": 300,
+      "forbiddenPattern": "\\b(gonna|wanna|kinda|lol|u)\\b",
+      "modelAnswer": "Severe traffic congestion has become a defining challenge for rapidly growing cities. The primary causes are rapid urbanisation and heavy reliance on private vehicles. As more residents move to metropolitan areas for employment, outdated road networks struggle to handle peak-hour volume, especially where buses and trains are unreliable. Consequently, commuters lose productive hours and urban air quality deteriorates. To address this, governments should invest heavily in punctual, affordable public transport such as metro lines and dedicated bus lanes. Furthermore, congestion charges in city centres and safe cycling infrastructure can encourage drivers to switch modes. In conclusion, combining better public transit with smart demand management offers the most sustainable solution."
+    },
+    {
+      "id": "ielts_task1_gt_leave",
+      "level": "b1",
+      "formal": true,
+      "title": "GT Task 1 · Semi-Formal Letter: Exam Leave Request",
+      "titleNepali": "GT Task 1 · अर्ध-औपचारिक पत्र: परीक्षा बिदा अनुरोध",
+      "situation": "You need three days of leave from work to sit your IELTS exam. Write a polite letter to your manager explaining the dates, how your tasks will be covered, and thanking them.",
+      "situationNepali": "IELTS परीक्षा दिन कामबाट तीन दिन बिदा चाहिन्छ। मिति र कामको व्यवस्थापन उल्लेख गर्दै म्यानेजरलाई पत्र लेख्नुहोस्।",
+      "greetings": [
+        "dear",
+        "hello"
+      ],
+      "closings": [
+        "kind regards",
+        "best regards",
+        "sincerely",
+        "thank you"
+      ],
+      "required": [
+        [
+          "leave",
+          "days",
+          "exam",
+          "ielts",
+          "request"
+        ],
+        [
+          "tasks",
+          "work",
+          "colleague",
+          "cover",
+          "handover"
+        ],
+        [
+          "thank",
+          "appreciate",
+          "support"
+        ]
+      ],
+      "connectors": [
+        "however",
+        "therefore",
+        "moreover",
+        "although",
+        "in addition"
+      ],
+      "minConnectors": 1,
+      "minWords": 100,
+      "maxWords": 220,
+      "forbiddenPattern": "\\b(gonna|wanna|lol|u)\\b",
+      "modelAnswer": "Dear Ms. Gurung,\n\nI am writing to request three days of annual leave from 12 to 14 November so that I can sit my upcoming IELTS examination. Although the test itself takes place on 13 November, I need a day beforehand for final preparation and travel to the test centre. To ensure our team schedule is unaffected, I will complete all weekly client reports before I leave. In addition, my colleague Ramesh has kindly agreed to monitor urgent emails during my absence. I would greatly appreciate your approval of this request, and thank you for your continued support.\n\nKind regards,\nSita Thapa"
+    },
+    {
+      "id": "ielts_task1_ac_bar",
+      "level": "b2",
+      "formal": true,
+      "title": "Academic Task 1 · Bar Chart: City Commuting Modes",
+      "titleNepali": "Academic Task 1 · बार चार्ट: सहरमा यात्राका माध्यम",
+      "situation": "Compare how residents in London, Tokyo, and Sydney commute to work by train, car, bus, and bicycle. Highlight the highest and lowest figures (120–220 words).",
+      "situationNepali": "लन्डन, टोकियो र सिड्नीका बासिन्दाले काममा जान प्रयोग गर्ने यात्राका माध्यमहरूको तुलना गर्नुहोस्।",
+      "greetings": [],
+      "closings": [],
+      "required": [
+        [
+          "overall",
+          "compare",
+          "highest",
+          "lowest",
+          "commute"
+        ],
+        [
+          "train",
+          "car",
+          "bus",
+          "bicycle",
+          "cycling"
+        ],
+        [
+          "london",
+          "tokyo",
+          "sydney"
+        ]
+      ],
+      "connectors": [
+        "overall",
+        "whereas",
+        "while",
+        "in contrast",
+        "by comparison",
+        "however"
+      ],
+      "minConnectors": 2,
+      "minWords": 110,
+      "maxWords": 240,
+      "forbiddenPattern": "\\b(gonna|wanna|lol|u)\\b",
+      "modelAnswer": "The bar chart compares the percentage of commuters using four modes of transport in London, Tokyo, and Sydney. Overall, trains dominate in Tokyo and London, whereas private cars remain the most popular choice in Sydney. In Tokyo, 64% of workers travel by train, compared with 48% in London and only 22% in Sydney. In contrast, 55% of Sydney residents drive to work, which is more than triple Tokyo's figure of 16%. Bus usage is relatively similar across all three cities, hovering between 15% and 20%. Finally, cycling accounts for the smallest share everywhere, peaking at 9% in London and falling to just 3% in Sydney."
+    }
+  ]
+}

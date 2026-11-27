@@ -1,0 +1,19 @@
+{
+  "countryCode": "ielts",
+  "examYear": 2027,
+  "primaryColor": "#0F75BC",
+  "uiLanguages": [
+    "en"
+  ],
+  "questionLanguages": [
+    "en"
+  ],
+  "premium": {
+    "priceDisplay": "$9.99",
+    "productId": "ielts_learning_2027_lifetime",
+    "freeQuestionLimit": 200,
+    "freeMockCount": 1
+  },
+  "dailyChallengeSize": 10,
+  "quickSessionSize": 5
+}

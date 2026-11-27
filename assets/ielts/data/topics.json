@@ -1,0 +1,32 @@
+{
+  "topics": [
+    {
+      "id": "reading_tfng",
+      "title": "Reading: True / False / Not Given",
+      "level": "b1",
+      "questionCount": 39,
+      "premiumLocked": false
+    },
+    {
+      "id": "reading_headings",
+      "title": "Reading: Main ideas & headings",
+      "level": "b2",
+      "questionCount": 15,
+      "premiumLocked": false
+    },
+    {
+      "id": "grammar_cohesion",
+      "title": "Writing: Grammar & cohesion",
+      "level": "b2",
+      "questionCount": 63,
+      "premiumLocked": false
+    },
+    {
+      "id": "vocab_academic",
+      "title": "Vocabulary: Academic words",
+      "level": "b1",
+      "questionCount": 97,
+      "premiumLocked": false
+    }
+  ]
+}

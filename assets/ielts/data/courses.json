@@ -1,0 +1,109 @@
+{
+  "courses": [
+    {
+      "id": "ielts_band_5_6",
+      "title": "IELTS Band 5.5–6.5 Foundation",
+      "level": "b1",
+      "passPercent": 70,
+      "units": [
+        {
+          "id": "unit_band5_reading",
+          "order": 1,
+          "title": "True / False / Not Given Mastery",
+          "titleNepali": "True / False / Not Given को आधारभूत अभ्यास",
+          "level": "b1",
+          "objectives": [
+            "Distinguish False (contradiction) from Not Given (missing info)",
+            "Spot extreme qualifiers like 'all', 'never', and 'only'"
+          ],
+          "objectivesNepali": [
+            "False (विरोधाभास) र Not Given (जानकारी नभएको) छुट्याउनुहोस्",
+            "'all', 'never', 'only' जस्ता कडा शब्दहरू चिन्नुहोस्"
+          ],
+          "grammarNote": "Never rely on outside knowledge. Locate the exact sentence in the passage, then compare meaning—not just matching keywords.",
+          "grammarNoteNepali": "बाहिरी ज्ञान प्रयोग नगर्नुहोस्। अनुच्छेदमा सान्दर्भिक वाक्य भेटेर शब्द होइन अर्थ तुलना गर्नुहोस्।",
+          "questionIds": [
+            "ielts_0001",
+            "ielts_0002",
+            "ielts_0003",
+            "ielts_0004",
+            "ielts_0005",
+            "ielts_0006"
+          ],
+          "sentenceIds": [
+            "sent_001",
+            "sent_002"
+          ]
+        },
+        {
+          "id": "unit_band6_writing",
+          "order": 2,
+          "title": "Grammar & Cohesion for Writing",
+          "titleNepali": "लेखनका लागि व्याकरण र सुसंगति",
+          "level": "b1",
+          "objectives": [
+            "Use contrast linkers (however, although, despite) accurately",
+            "Avoid subject-verb agreement and comma-splice errors"
+          ],
+          "objectivesNepali": [
+            "Although, despite र however को सही प्रयोग सिक्नुहोस्",
+            "वाक्य संरचना र क्रिया मेलका सामान्य गल्ती हटाउनुहोस्"
+          ],
+          "grammarNote": "Use 'although' + clause (subject + verb), and 'despite' + noun phrase or -ing form.",
+          "grammarNoteNepali": "'Although' पछि पूरा वाक्य र 'despite' पछि नाम वा -ing रूप आउँछ।",
+          "questionIds": [
+            "ielts_0013",
+            "ielts_0014",
+            "ielts_0015",
+            "ielts_0016",
+            "ielts_0017",
+            "ielts_0018"
+          ],
+          "sentenceIds": [
+            "sent_003",
+            "sent_004"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ielts_band_7_plus",
+      "title": "IELTS Band 7.0–8.5 Academic & GT",
+      "level": "b2",
+      "passPercent": 75,
+      "units": [
+        {
+          "id": "unit_band7_cohesion",
+          "order": 1,
+          "title": "Headings & Academic Vocabulary",
+          "titleNepali": "शीर्षक छनोट र शैक्षिक शब्दभण्डार",
+          "level": "b2",
+          "objectives": [
+            "Identify a paragraph's main idea rather than a single detail",
+            "Recognise academic paraphrases and synonyms"
+          ],
+          "objectivesNepali": [
+            "एउटा विवरण होइन सम्पूर्ण अनुच्छेदको मुख्य विचार चिन्नुहोस्",
+            "Academic पर्यायवाची र paraphrase पहिचान गर्नुहोस्"
+          ],
+          "grammarNote": "Read the topic sentence and concluding sentence first, then verify that your chosen heading covers the whole paragraph.",
+          "grammarNoteNepali": "पहिले सुरु र अन्त्यको वाक्य पढ्नुहोस् र छानिएको शीर्षकले पूरै अनुच्छेद समेट्छ कि जाँच गर्नुहोस्।",
+          "questionIds": [
+            "ielts_0009",
+            "ielts_0010",
+            "ielts_0011",
+            "ielts_0012",
+            "ielts_0021",
+            "ielts_0022",
+            "ielts_0023",
+            "ielts_0024"
+          ],
+          "sentenceIds": [
+            "sent_005",
+            "sent_006"
+          ]
+        }
+      ]
+    }
+  ]
+}

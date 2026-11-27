@@ -1,0 +1,582 @@
+{
+  "modules": [
+    {
+      "id": "ielts_part1_2",
+      "title": "Listening Parts 1 & 2 · Everyday Contexts",
+      "titleNepali": "Listening भाग १ र २ · दैनिक संवाद",
+      "description": "Booking enquiries, library orientation, and local services with distractor traps.",
+      "descriptionNepali": "बुकिङ, पुस्तकालय र दैनिक सेवाका संवादहरू — distractors सहित।"
+    },
+    {
+      "id": "ielts_part3_4",
+      "title": "Listening Parts 3 & 4 · Academic Contexts",
+      "titleNepali": "Listening भाग ३ र ४ · शैक्षिक छलफल र व्याख्यान",
+      "description": "University tutorials and academic lecture excerpts.",
+      "descriptionNepali": "विश्वविद्यालय छलफल र शैक्षिक व्याख्यानका अभ्यास।"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "ielts_list_01",
+      "moduleId": "ielts_part1_2",
+      "level": "b1",
+      "title": "Part 1: University Library Registration",
+      "titleNepali": "भाग १: विश्वविद्यालय पुस्तकालय दर्ता",
+      "lines": [
+        {
+          "speaker": "Librarian",
+          "text": "Good morning! Are you registering for a student library card today?",
+          "ne": "शुभ प्रभात! के तपाईं आज विद्यार्थी पुस्तकालय कार्ड दर्ता गर्न आउनुभएको हो?",
+          "en": "Good morning! Are you registering for a student library card today?"
+        },
+        {
+          "speaker": "Student",
+          "text": "Yes, I am a first-year postgraduate student. My surname is Adhikari.",
+          "ne": "हो, म स्नातकोत्तर पहिलो वर्षको विद्यार्थी हुँ। मेरो थर अधिकारी हो।",
+          "en": "Yes, I am a first-year postgraduate student. My surname is Adhikari."
+        },
+        {
+          "speaker": "Librarian",
+          "text": "Undergraduates may borrow six books, whereas postgraduates can borrow twelve for three weeks.",
+          "ne": "स्नातक विद्यार्थीले छ वटा किताब लिन पाउँछन्, तर स्नातकोत्तरले तीन हप्ताका लागि बाह्र वटा लिन पाउँछन्।",
+          "en": "Undergraduates may borrow six books, whereas postgraduates can borrow twelve for three weeks."
+        },
+        {
+          "speaker": "Student",
+          "text": "That is great. Is the library open on Sunday evenings?",
+          "ne": "धेरै राम्रो। के पुस्तकालय आइतबार बेलुका खुला रहन्छ?",
+          "en": "That is great. Is the library open on Sunday evenings?"
+        },
+        {
+          "speaker": "Librarian",
+          "text": "We used to close at six, but from this term we stay open until nine o'clock.",
+          "ne": "पहिले हामी छ बजे बन्द गर्थ्यौं, तर यो सत्रदेखि नौ बजेसम्म खुला रहन्छौं।",
+          "en": "We used to close at six, but from this term we stay open until nine o'clock."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "How many books can the student borrow at one time?",
+          "promptNepali": "विद्यार्थीले एकैपटक कति वटा किताब लिन पाउँछन्?",
+          "options": [
+            {
+              "en": "Six books",
+              "ne": "छ वटा किताब"
+            },
+            {
+              "en": "Twelve books",
+              "ne": "बाह्र वटा किताब"
+            },
+            {
+              "en": "Three books",
+              "ne": "तीन वटा किताब"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "prompt": "What time does the library close on Sundays this term?",
+          "promptNepali": "यो सत्रमा आइतबार पुस्तकालय कति बजे बन्द हुन्छ?",
+          "options": [
+            {
+              "en": "6:00 pm",
+              "ne": "बेलुका ६ बजे"
+            },
+            {
+              "en": "9:00 pm",
+              "ne": "बेलुका ९ बजे"
+            },
+            {
+              "en": "Closed on Sundays",
+              "ne": "आइतबार बन्द हुन्छ"
+            }
+          ],
+          "answerIndex": 1
+        }
+      ],
+      "blank": {
+        "lineIndex": 2,
+        "options": [
+          "twelve",
+          "six",
+          "three"
+        ],
+        "answerIndex": 0
+      }
+    },
+    {
+      "id": "ielts_list_02",
+      "moduleId": "ielts_part1_2",
+      "level": "b1",
+      "title": "Part 2: Community Sports Centre Tour",
+      "titleNepali": "भाग २: सामुदायिक खेलकुद केन्द्र भ्रमण",
+      "lines": [
+        {
+          "speaker": "Guide",
+          "text": "Welcome to Riverside Sports Centre. Our newly renovated swimming pool reopened last Monday.",
+          "ne": "रिभरसाइड खेलकुद केन्द्रमा स्वागत छ। हाम्रो मर्मत गरिएको पौडी पोखरी गत सोमबार फेरि खुल्यो।",
+          "en": "Welcome to Riverside Sports Centre. Our newly renovated swimming pool reopened last Monday."
+        },
+        {
+          "speaker": "Guide",
+          "text": "Members can book badminton courts up to seven days in advance through the mobile app.",
+          "ne": "सदस्यहरूले मोबाइल एपमार्फत सात दिनअगावै ब्याडमिन्टन कोर्ट बुक गर्न सक्छन्।",
+          "en": "Members can book badminton courts up to seven days in advance through the mobile app."
+        },
+        {
+          "speaker": "Guide",
+          "text": "Please note that the climbing wall is closed on Wednesdays for routine safety inspection.",
+          "ne": "कृपया ध्यान दिनुहोला, सुरक्षा जाँचका लागि क्लाइम्बिङ वाल बुधबार बन्द रहन्छ।",
+          "en": "Please note that the climbing wall is closed on Wednesdays for routine safety inspection."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why is the climbing wall closed on Wednesdays?",
+          "promptNepali": "बुधबार क्लाइम्बिङ वाल किन बन्द रहन्छ?",
+          "options": [
+            {
+              "en": "For swimming competitions",
+              "ne": "पौडी प्रतियोगिताका लागि"
+            },
+            {
+              "en": "For routine safety inspection",
+              "ne": "नियमित सुरक्षा जाँचका लागि"
+            },
+            {
+              "en": "For staff training",
+              "ne": "कर्मचारी तालिमका लागि"
+            }
+          ],
+          "answerIndex": 1
+        }
+      ],
+      "blank": {
+        "lineIndex": 1,
+        "options": [
+          "seven",
+          "three",
+          "fourteen"
+        ],
+        "answerIndex": 0
+      }
+    },
+    {
+      "id": "ielts_list_03",
+      "moduleId": "ielts_part3_4",
+      "level": "b2",
+      "title": "Part 3: Research Project Tutorial",
+      "titleNepali": "भाग ३: अनुसन्धान परियोजना छलफल",
+      "lines": [
+        {
+          "speaker": "Tutor",
+          "text": "How is your dissertation survey on urban cycling progressing?",
+          "ne": "सहरी साइकल यातायातसम्बन्धी तपाईंको शोध सर्वेक्षण कसरी चलिरहेको छ?",
+          "en": "How is your dissertation survey on urban cycling progressing?"
+        },
+        {
+          "speaker": "Student",
+          "text": "We collected eighty responses, but almost all participants were university students.",
+          "ne": "हामीले ८० उत्तर संकलन गर्‍यौं, तर झन्डै सबै सहभागी विश्वविद्यालयका विद्यार्थी थिए।",
+          "en": "We collected eighty responses, but almost all participants were university students."
+        },
+        {
+          "speaker": "Tutor",
+          "text": "To avoid sampling bias, you should also interview older commuters near the train station.",
+          "ne": "नमुना पक्षपातबाट बच्न तपाईंले रेल स्टेसन नजिकका ज्येष्ठ यात्रुहरूको पनि अन्तर्वार्ता लिनुपर्छ।",
+          "en": "To avoid sampling bias, you should also interview older commuters near the train station."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What problem does the tutor identify in the student's survey?",
+          "promptNepali": "शिक्षकले विद्यार्थीको सर्वेक्षणमा के समस्या औंल्याउँछन्?",
+          "options": [
+            {
+              "en": "Too many questions",
+              "ne": "धेरै प्रश्नहरू"
+            },
+            {
+              "en": "Sampling bias toward students",
+              "ne": "विद्यार्थी मात्र समेटिएको नमुना पक्षपात"
+            },
+            {
+              "en": "Missing budget figures",
+              "ne": "बजेट विवरण नभएको"
+            }
+          ],
+          "answerIndex": 1
+        }
+      ],
+      "blank": {
+        "lineIndex": 2,
+        "options": [
+          "commuters",
+          "students",
+          "tourists"
+        ],
+        "answerIndex": 0
+      }
+    },
+    {
+      "id": "ielts_list_04",
+      "moduleId": "ielts_part1_2",
+      "level": "b1",
+      "title": "Part 1: Student Accommodation Booking",
+      "titleNepali": "भाग १: विद्यार्थी आवास बुकिङ",
+      "lines": [
+        {
+          "speaker": "Officer",
+          "text": "Hello, University Housing Office. How can I help you today?",
+          "ne": "नमस्कार, विश्वविद्यालय आवास कार्यालय। म तपाईंलाई कसरी सहयोग गर्न सक्छु?",
+          "en": "Hello, University Housing Office. How can I help you today?"
+        },
+        {
+          "speaker": "Student",
+          "text": "I would like to book a single studio room for the autumn semester starting on 14 September.",
+          "ne": "म १४ सेप्टेम्बरदेखि सुरु हुने शरद सत्रको लागि एकल स्टुडियो कोठा बुक गर्न चाहन्छु।",
+          "en": "I would like to book a single studio room for the autumn semester starting on 14 September."
+        },
+        {
+          "speaker": "Officer",
+          "text": "A shared flat is 140 pounds a week, while a single studio is 185 pounds including heating and Wi-Fi.",
+          "ne": "साझा फ्ल्याट हप्ताको १४० पाउन्ड पर्छ, तर एकल स्टुडियोमा हिटिङ र वाइफाइ सहित १८५ पाउन्ड पर्छ।",
+          "en": "A shared flat is 140 pounds a week, while a single studio is 185 pounds including heating and Wi-Fi."
+        },
+        {
+          "speaker": "Student",
+          "text": "Do I need to pay a refundable deposit before I arrive?",
+          "ne": "के म आउनुअघि फिर्ता हुने धरौटी तिर्नुपर्छ?",
+          "en": "Do I need to pay a refundable deposit before I arrive?"
+        },
+        {
+          "speaker": "Officer",
+          "text": "Yes, the deposit used to be 300 pounds, but this year it is 250 pounds payable by Friday.",
+          "ne": "हो, पहिले धरौटी ३०० पाउन्ड थियो, तर यस वर्ष शुक्रबारसम्म २५० पाउन्ड तिर्नुपर्छ।",
+          "en": "Yes, the deposit used to be 300 pounds, but this year it is 250 pounds payable by Friday."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "How much is the weekly rent for a single studio?",
+          "promptNepali": "एकल स्टुडियोको साप्ताहिक भाडा कति हो?",
+          "options": [
+            {
+              "en": "140 pounds",
+              "ne": "१४० पाउन्ड"
+            },
+            {
+              "en": "185 pounds",
+              "ne": "१८५ पाउन्ड"
+            },
+            {
+              "en": "250 pounds",
+              "ne": "२५० पाउन्ड"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "prompt": "What is this year's refundable deposit?",
+          "promptNepali": "यस वर्षको फिर्ता हुने धरौटी कति हो?",
+          "options": [
+            {
+              "en": "300 pounds",
+              "ne": "३०० पाउन्ड"
+            },
+            {
+              "en": "250 pounds",
+              "ne": "२५० पाउन्ड"
+            },
+            {
+              "en": "185 pounds",
+              "ne": "१८५ पाउन्ड"
+            }
+          ],
+          "answerIndex": 1
+        }
+      ],
+      "blank": {
+        "lineIndex": 2,
+        "options": [
+          "185",
+          "140",
+          "250"
+        ],
+        "answerIndex": 0
+      }
+    },
+    {
+      "id": "ielts_list_05",
+      "moduleId": "ielts_part1_2",
+      "level": "b1",
+      "title": "Part 2: City Museum Guided Tour",
+      "titleNepali": "भाग २: सिटी म्युजियम गाइडेड टुर",
+      "lines": [
+        {
+          "speaker": "Guide",
+          "text": "Welcome to the City History Museum. Before we enter the main hall, please note two updates.",
+          "ne": "सिटी हिस्ट्री म्युजियममा स्वागत छ। मुख्य हलमा प्रवेश गर्नुअघि कृपया दुईवटा सूचना ध्यान दिनुहोस्।",
+          "en": "Welcome to the City History Museum. Before we enter the main hall, please note two updates."
+        },
+        {
+          "speaker": "Guide",
+          "text": "The Ancient Textiles gallery on the second floor is closed for lighting repairs until Thursday.",
+          "ne": "दोस्रो तलाको प्राचीन कपडा ग्यालरी बिहीबारसम्म बत्ती मर्मतका लागि बन्द छ।",
+          "en": "The Ancient Textiles gallery on the second floor is closed for lighting repairs until Thursday."
+        },
+        {
+          "speaker": "Guide",
+          "text": "However, our new Maritime Maps exhibition is open on the ground floor next to the cafe.",
+          "ne": "यद्यपि, हाम्रो नयाँ सामुद्रिक नक्सा प्रदर्शनी भुइँ तलामा क्याफेको छेउमा खुला छ।",
+          "en": "However, our new Maritime Maps exhibition is open on the ground floor next to the cafe."
+        },
+        {
+          "speaker": "Guide",
+          "text": "Free audio guides are available at the north entrance, and photography without flash is permitted.",
+          "ne": "निःशुल्क अडियो गाइड उत्तर प्रवेशद्वारमा उपलब्ध छन्, र फ्ल्यास बिना फोटो खिच्न अनुमति छ।",
+          "en": "Free audio guides are available at the north entrance, and photography without flash is permitted."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Where is the new Maritime Maps exhibition located?",
+          "promptNepali": "नयाँ सामुद्रिक नक्सा प्रदर्शनी कहाँ छ?",
+          "options": [
+            {
+              "en": "Second floor",
+              "ne": "दोस्रो तलामा"
+            },
+            {
+              "en": "Ground floor next to the cafe",
+              "ne": "भुइँ तलामा क्याफेको छेउमा"
+            },
+            {
+              "en": "North entrance",
+              "ne": "उत्तर प्रवेशद्वारमा"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "prompt": "What is allowed inside the museum?",
+          "promptNepali": "म्युजियमभित्र के अनुमति छ?",
+          "options": [
+            {
+              "en": "Flash photography",
+              "ne": "फ्ल्यास सहित फोटो"
+            },
+            {
+              "en": "Photography without flash",
+              "ne": "फ्ल्यास बिना फोटो"
+            },
+            {
+              "en": "Entering Ancient Textiles",
+              "ne": "प्राचीन कपडा ग्यालरी प्रवेश"
+            }
+          ],
+          "answerIndex": 1
+        }
+      ],
+      "blank": {
+        "lineIndex": 2,
+        "options": [
+          "ground",
+          "second",
+          "north"
+        ],
+        "answerIndex": 0
+      }
+    },
+    {
+      "id": "ielts_list_06",
+      "moduleId": "ielts_part1_2",
+      "level": "b1",
+      "title": "Part 2: Sports Centre Membership",
+      "titleNepali": "भाग २: खेलकुद केन्द्र सदस्यता",
+      "lines": [
+        {
+          "speaker": "Manager",
+          "text": "Our sports centre offers three membership tiers: off-peak, standard, and all-inclusive.",
+          "ne": "हाम्रो खेलकुद केन्द्रले तीन प्रकारका सदस्यता दिन्छ: अफ-पिक, स्ट्यान्डर्ड र अल-इन्क्लुसिभ।",
+          "en": "Our sports centre offers three membership tiers: off-peak, standard, and all-inclusive."
+        },
+        {
+          "speaker": "Manager",
+          "text": "Off-peak members can use the gym and swimming pool between 9 a.m. and 4 p.m. on weekdays.",
+          "ne": "अफ-पिक सदस्यहरूले हप्ताका दिनहरूमा बिहान ९ देखि बेलुका ४ बजेसम्म जिम र स्विमिङ पुल प्रयोग गर्न सक्छन्।",
+          "en": "Off-peak members can use the gym and swimming pool between 9 a.m. and 4 p.m. on weekdays."
+        },
+        {
+          "speaker": "Manager",
+          "text": "Fitness classes are included in all-inclusive membership, whereas standard members pay 5 pounds per class.",
+          "ne": "फिटनेस कक्षाहरू अल-इन्क्लुसिभ सदस्यतामा समावेश छन्, जबकि स्ट्यान्डर्ड सदस्यले प्रति कक्षा ५ पाउन्ड तिर्नुपर्छ।",
+          "en": "Fitness classes are included in all-inclusive membership, whereas standard members pay 5 pounds per class."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "When can off-peak members use the pool?",
+          "promptNepali": "अफ-पिक सदस्यले स्विमिङ पुल कहिले प्रयोग गर्न सक्छन्?",
+          "options": [
+            {
+              "en": "Anytime on weekends",
+              "ne": "सप्ताहान्तमा जुनसुकै बेला"
+            },
+            {
+              "en": "9 a.m. to 4 p.m. on weekdays",
+              "ne": "हप्ताका दिनमा बिहान ९ देखि ४ बजे"
+            },
+            {
+              "en": "6 p.m. to 10 p.m.",
+              "ne": "बेलुका ६ देखि १० बजे"
+            }
+          ],
+          "answerIndex": 1
+        }
+      ],
+      "blank": {
+        "lineIndex": 1,
+        "options": [
+          "weekdays",
+          "weekends",
+          "evenings"
+        ],
+        "answerIndex": 0
+      }
+    },
+    {
+      "id": "ielts_list_07",
+      "moduleId": "ielts_part3_4",
+      "level": "b2",
+      "title": "Part 3: Group Presentation Planning",
+      "titleNepali": "भाग ३: समूह प्रस्तुति योजना",
+      "lines": [
+        {
+          "speaker": "Tutor",
+          "text": "Have you decided how to collect data for your transport survey?",
+          "ne": "के तपाईंहरूले यातायात सर्वेक्षणको डेटा कसरी संकलन गर्ने निर्णय गर्नुभयो?",
+          "en": "Have you decided how to collect data for your transport survey?"
+        },
+        {
+          "speaker": "Maya",
+          "text": "Initially we planned street interviews, but online questionnaires will reach a wider age range.",
+          "ne": "सुरुमा हामीले सडक अन्तर्वार्ता योजना बनायौं, तर अनलाइन प्रश्नावलीले धेरै उमेर समूहमा पुग्न मद्दत गर्छ।",
+          "en": "Initially we planned street interviews, but online questionnaires will reach a wider age range."
+        },
+        {
+          "speaker": "Liam",
+          "text": "We aim for 120 responses and will submit our draft slides on Tuesday before the Friday seminar.",
+          "ne": "हाम्रो लक्ष्य १२० उत्तर संकलन गर्ने छ र शुक्रबारको सेमिनारअघि मंगलबार मस्यौदा स्लाइड बुझाउनेछौं।",
+          "en": "We aim for 120 responses and will submit our draft slides on Tuesday before the Friday seminar."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Which data collection method did the students finally choose?",
+          "promptNepali": "विद्यार्थीहरूले अन्ततः कुन डेटा संकलन विधि रोजे?",
+          "options": [
+            {
+              "en": "Street interviews",
+              "ne": "सडक अन्तर्वार्ता"
+            },
+            {
+              "en": "Online questionnaires",
+              "ne": "अनलाइन प्रश्नावली"
+            },
+            {
+              "en": "Phone calls",
+              "ne": "फोन कल"
+            }
+          ],
+          "answerIndex": 1
+        },
+        {
+          "prompt": "When will the draft slides be submitted?",
+          "promptNepali": "मस्यौदा स्लाइड कहिले बुझाइनेछ?",
+          "options": [
+            {
+              "en": "Tuesday",
+              "ne": "मंगलबार"
+            },
+            {
+              "en": "Thursday",
+              "ne": "बिहीबार"
+            },
+            {
+              "en": "Friday",
+              "ne": "शुक्रबार"
+            }
+          ],
+          "answerIndex": 0
+        }
+      ],
+      "blank": {
+        "lineIndex": 1,
+        "options": [
+          "online",
+          "street",
+          "phone"
+        ],
+        "answerIndex": 0
+      }
+    },
+    {
+      "id": "ielts_list_08",
+      "moduleId": "ielts_part3_4",
+      "level": "b2",
+      "title": "Part 4: History of Marine Navigation",
+      "titleNepali": "भाग ४: सामुद्रिक नेभिगेसनको इतिहास",
+      "lines": [
+        {
+          "speaker": "Lecturer",
+          "text": "For centuries, sailors could determine latitude by measuring the angle of the sun or North Star.",
+          "ne": "शताब्दीयौंसम्म नाविकहरूले सूर्य वा ध्रुव ताराको कोण नापेर अक्षांश पत्ता लगाउन सक्थे।",
+          "en": "For centuries, sailors could determine latitude by measuring the angle of the sun or North Star."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "Determining longitude, however, required an accurate clock that could survive humidity and ship movement.",
+          "ne": "तर देशान्तर पत्ता लगाउन आर्द्रता र जहाजको चाल सहन सक्ने सटीक घडी आवश्यक थियो।",
+          "en": "Determining longitude, however, required an accurate clock that could survive humidity and ship movement."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "In the 1760s, John Harrison's marine chronometer finally solved this problem and dramatically reduced shipwrecks.",
+          "ne": "१७६० को दशकमा जोन ह्यारिसनको मरीन क्रोनोमिटरले अन्ततः यो समस्या समाधान गर्‍यो र जहाज दुर्घटना घटायो।",
+          "en": "In the 1760s, John Harrison's marine chronometer finally solved this problem and dramatically reduced shipwrecks."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What was needed to calculate longitude accurately at sea?",
+          "promptNepali": "समुद्रमा देशान्तर सटीक रूपमा नाप्न के आवश्यक थियो?",
+          "options": [
+            {
+              "en": "A magnetic compass",
+              "ne": "चुम्बकीय कम्पास"
+            },
+            {
+              "en": "A reliable marine clock",
+              "ne": "विश्वसनीय सामुद्रिक घडी"
+            },
+            {
+              "en": "A larger telescope",
+              "ne": "ठूलो दूरबिन"
+            }
+          ],
+          "answerIndex": 1
+        }
+      ],
+      "blank": {
+        "lineIndex": 1,
+        "options": [
+          "clock",
+          "compass",
+          "star"
+        ],
+        "answerIndex": 0
+      }
+    }
+  ]
+}

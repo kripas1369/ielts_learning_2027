@@ -1,0 +1,1133 @@
+{
+  "@@locale": "fi",
+  "appName": "IELTS Learning 2027",
+  "examName": "IELTS Learning 2027",
+  "examYear": "Band 5–9 · २०२७",
+  "tabHome": "होम",
+  "tabPractice": "अभ्यास",
+  "tabMock": "मोक टेस्ट",
+  "tabSkills": "सीपहरू",
+  "tabStats": "तथ्यांक",
+  "tabSettings": "सेटिङ",
+  "actionNext": "अर्को",
+  "actionBack": "पछाडि",
+  "actionDone": "सकियो",
+  "actionStart": "सुरु गर्नुहोस्",
+  "actionContinue": "जारी राख्नुहोस्",
+  "actionSkip": "छोड्नुहोस्",
+  "actionClose": "बन्द गर्नुहोस्",
+  "actionPause": "रोक्नुहोस्",
+  "actionResume": "फेरि सुरु",
+  "mockPausedTitle": "Mock exam paused",
+  "mockPausedBody": "Take a break — the countdown is frozen. Tap resume when you are ready.",
+  "mockCompletedBanner": "COMPLETED",
+  "actionRetry": "फेरि प्रयास",
+  "actionCancel": "रद्द",
+  "actionConfirm": "ठीक छ",
+  "actionSave": "सेभ",
+  "actionSubmit": "पेश गर्नुहोस्",
+  "actionReview": "उत्तर हेर्नुहोस्",
+  "actionSearch": "खोज्नुहोस्",
+  "actionSeeAll": "सबै हेर्नुहोस्",
+  "actionFinish": "समाप्त",
+  "onboardTitle1": "IELTS Learning 2027 सँग तयारी गर्नुहोस्",
+  "onboardBody1": "Academic र General Training अभ्यास — अंग्रेजी र नेपाली व्याख्यासहित।",
+  "onboardTitle2": "अभ्यास",
+  "onboardBody2": "विषयअनुसार सिक्नुहोस् र कमजोर भाग सुधार्नुहोस्।",
+  "onboardTitle3": "IELTS शब्दभण्डार बनाउनुहोस्",
+  "onboardBody3": "Academic शब्द र Speaking वाक्यहरू — नेपाली अर्थसहित।",
+  "onboardTitle4": "प्रगति हेर्नुहोस्",
+  "onboardBody4": "तपाईं कहाँ हुनुहुन्छ र अब के सिक्ने भनेर हेर्नुहोस्।",
+  "onboardTargetDateTitle": "तपाईंको IELTS परीक्षा कहिले?",
+  "onboardTargetDateBody": "यसलाई दैनिक योजनामा बदल्छौँ। पछि पनि परिवर्तन गर्न सकिन्छ।",
+  "onboardTargetDateLater": "पछि निर्णय गर्छु",
+  "onboardStart": "सिक्न सुरु गर्नुहोस्",
+  "greetingMorning": "शुभ प्रभात",
+  "greetingAfternoon": "नमस्कार",
+  "greetingEvening": "शुभ सन्ध्या",
+  "homeStartFirst": "सिक्न सुरु गर्नुहोस्",
+  "homeStartFirstBody": "५ वटा छिटो प्रश्न — करिब २ मिनेट।",
+  "homeWelcomeBack": "फेरि स्वागत छ",
+  "homeHeadlineFirst": "तयार हुँदा सुरु गर्नुहोस्",
+  "homePathTitle": "कसरी सिक्ने",
+  "homePathPractice": "विषयअनुसार अभ्यास",
+  "homePathPracticeSub": "{questions} questions · {topics} topics",
+  "@homePathPracticeSub": {
+    "placeholders": {
+      "questions": {
+        "type": "int"
+      },
+      "topics": {
+        "type": "int"
+      }
+    }
+  },
+  "homePathMock": "मोक टेस्ट दिनुहोस्",
+  "homePathMockSub": "{count} timed practice tests",
+  "@homePathMockSub": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homePathSkills": "IELTS सीप र शब्दभण्डार",
+  "homePathSkillsSub": "{words} शब्द · वाक्य पनि",
+  "@homePathSkillsSub": {
+    "placeholders": {
+      "words": {
+        "type": "int"
+      }
+    }
+  },
+  "homeBrowseTopics": "विषय हेर्नुहोस्",
+  "homeHeadlineWeakTopic": "Your weakest topic is {topic}",
+  "@homeHeadlineWeakTopic": {
+    "placeholders": {
+      "topic": {
+        "type": "String"
+      }
+    }
+  },
+  "homeHeadlineStrong": "You're preparing well — {percent}% readiness",
+  "@homeHeadlineStrong": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "homeHeadlineTodayReady": "Today's challenge is ready",
+  "homeHeadlineTodayDone": "Today's goal is complete",
+  "homeTodayTitle": "आज",
+  "homeTodayCitizenship": "IELTS अभ्यास",
+  "homeTodaySkills": "सीपहरू",
+  "homeTodaysChallenge": "आजको चुनौती",
+  "homeTodaysChallengeSub": "{count} questions · about {minutes} minutes",
+  "@homeTodaysChallengeSub": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "homeContinuePractice": "Continue practice",
+  "homeQuickPractice": "5 minutes today",
+  "homeMockExam": "मोक टेस्ट",
+  "homeSkillsBasics": "IELTS सीप",
+  "homeRecommendation": "Practice {topic} today",
+  "@homeRecommendation": {
+    "placeholders": {
+      "topic": {
+        "type": "String"
+      }
+    }
+  },
+  "homeRecommendationReason": "Your accuracy here is {percent}%",
+  "@homeRecommendationReason": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "homeYourPreparation": "Your preparation",
+  "homeStudyGuide": "अध्ययन गाइड",
+  "homeWeeklySummary": "This week",
+  "streakDays": "{count} day streak",
+  "@streakDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "streakStart": "Start a streak",
+  "questionProgress": "Question {index} of {total}",
+  "@questionProgress": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "questionVerdictCorrect": "Correct",
+  "questionVerdictIncorrect": "Not quite",
+  "questionCorrectAnswerIs": "Correct answer: {option}",
+  "@questionCorrectAnswerIs": {
+    "placeholders": {
+      "option": {
+        "type": "String"
+      }
+    }
+  },
+  "questionExplanation": "Explanation",
+  "questionSource": "Source",
+  "questionListen": "Listen to the question",
+  "questionBookmarkAdd": "Save question",
+  "questionBookmarkRemove": "Remove from saved",
+  "questionAddNote": "Add a note",
+  "questionNoteTitle": "Your note",
+  "questionReport": "Report an issue",
+  "questionPracticeSimilar": "Practice similar questions",
+  "questionExitTitle": "Leave this session?",
+  "questionExitBody": "Your answers so far are saved.",
+  "questionExitConfirm": "Leave",
+  "questionYourAnswer": "Your answer",
+  "practiceContentNotice": "Independent practice material. Not an official exam question.",
+  "reportTitle": "Report an issue",
+  "reportReasonWrongAnswer": "The answer looks incorrect",
+  "reportReasonTranslation": "Translation problem",
+  "reportReasonTypo": "Typo",
+  "reportReasonOutdated": "Outdated information",
+  "reportReasonAmbiguous": "The question is ambiguous",
+  "reportComment": "Anything else we should know?",
+  "reportSubmitted": "Thank you. Saved on this device.",
+  "practiceHubTitle": "Practice",
+  "practiceSmart": "Smart practice",
+  "practiceSmartSub": "Focuses on your weak areas",
+  "practiceByTopic": "Practice by topic",
+  "practiceByTopicSub": "Choose what to study",
+  "practiceContinueSub": "Pick up where you stopped",
+  "practiceQuick": "5 minutes today",
+  "practiceQuickSub": "A short {count} question session",
+  "@practiceQuickSub": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceSaved": "Saved questions",
+  "practiceSavedSub": "{count} saved",
+  "@practiceSavedSub": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceMistakes": "Mistake bank",
+  "practiceMistakesSub": "{count} to review",
+  "@practiceMistakesSub": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceRandom": "Random practice",
+  "practiceRandomSub": "Mixed questions from the full bank",
+  "practiceDifficult": "Difficult questions",
+  "practiceDifficultSub": "The ones most people get wrong",
+  "practiceAllTopics": "All topics",
+  "topicQuestionCount": "{count} questions",
+  "@topicQuestionCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "topicAccuracy": "{percent}% correct",
+  "@topicAccuracy": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "lockedPremium": "Premium",
+  "lockedWatchAd": "Watch ad",
+  "adUnlockTitle": "Unlock for 1 hour",
+  "adUnlockBody": "Watch a short video to unlock {title} for 1 hour.",
+  "@adUnlockBody": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "adUnlockWatch": "Watch video",
+  "adUnlockBusy": "Loading ad…",
+  "adUnlockFailed": "Ad unavailable. Try again in a moment.",
+  "adUnlockHint": "Watch a short video. You’ll have access for the time shown below.",
+  "adUnlockDuration": "{hours, plural, =1{Unlocks for 1 hour} other{Unlocks for {hours} hours}}",
+  "@adUnlockDuration": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsAdChoices": "Ad choices",
+  "settingsAdChoicesSub": "Manage how ads use your data",
+  "emptyTopicsTitle": "No topics yet",
+  "emptyTopicsBody": "Study content will appear here once it is loaded.",
+  "emptyMistakesTitle": "No mistakes yet",
+  "emptyMistakesBody": "You haven't answered anything incorrectly. Keep going.",
+  "emptySavedTitle": "Nothing saved yet",
+  "emptySavedBody": "Tap the bookmark icon on a question to keep it here.",
+  "emptySearchTitle": "No results",
+  "emptySearchBody": "Try a different word or clear your filters.",
+  "emptyStatsTitle": "No statistics yet",
+  "emptyStatsBody": "Complete your first practice session to see your progress.",
+  "emptyHistoryTitle": "No sessions yet",
+  "emptyHistoryBody": "Your completed sessions will be listed here.",
+  "emptyMockTitle": "अहिले मोक टेस्ट छैन",
+  "emptyMockBody": "स्कोर हेर्न पहिलो मोक टेस्ट दिनुहोस्।",
+  "resultTitleDaily": "Today's challenge complete",
+  "resultTitlePractice": "Session complete",
+  "resultTitleVocab": "Words practised",
+  "resultAccuracy": "{percent}% accuracy",
+  "@resultAccuracy": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "resultCorrect": "Correct",
+  "resultIncorrect": "Incorrect",
+  "resultUnanswered": "Unanswered",
+  "resultSkipped": "Skipped",
+  "resultScoreOf": "{correct} of {total}",
+  "@resultScoreOf": {
+    "placeholders": {
+      "correct": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "resultWeakest": "Focus next on {topic}",
+  "@resultWeakest": {
+    "placeholders": {
+      "topic": {
+        "type": "String"
+      }
+    }
+  },
+  "resultPracticeTopic": "Practice this topic",
+  "resultWordsPracticed": "{count} words practiced",
+  "@resultWordsPracticed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "resultComeBackTomorrow": "Come back tomorrow to continue your streak.",
+  "congrats1": "Well done",
+  "congrats2": "Great work",
+  "congrats3": "You're improving",
+  "congrats4": "Strong session",
+  "congrats5": "Another step closer",
+  "congrats6": "Keep it going",
+  "mockHubTitle": "मोक टेस्ट",
+  "mockFreeLabel": "Included",
+  "mockBestScore": "Best score",
+  "mockAverageScore": "Average",
+  "mockCompletedCount": "Completed",
+  "mockIntroQuestions": "{count} questions",
+  "@mockIntroQuestions": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "mockIntroDuration": "{minutes} minutes",
+  "@mockIntroDuration": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "mockIntroRule1": "The timer runs continuously once you start.",
+  "mockIntroRule2": "You can move between questions freely.",
+  "mockIntroRule3": "Explanations appear after you submit.",
+  "mockStart": "मोक टेस्ट सुरु",
+  "mockSubmitTitle": "Submit your exam?",
+  "mockSubmitBody": "{answered} answered, {unanswered} unanswered.",
+  "@mockSubmitBody": {
+    "placeholders": {
+      "answered": {
+        "type": "int"
+      },
+      "unanswered": {
+        "type": "int"
+      }
+    }
+  },
+  "mockTimeRemaining": "Time remaining",
+  "mockTimeUsed": "Time used",
+  "resultTitleMock": "मोक टेस्ट सकियो",
+  "guideArticleCount": "{count, plural, =1{1 article} other{{count} articles}}",
+  "@guideArticleCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "guideReadMore": "Read",
+  "sourcesIntro": "Practice content in this app is based on publicly available material. Tap a source to open the official website.",
+  "backupTitle": "Backup",
+  "backupExportBody": "Create a file containing your study progress. Keep it somewhere safe.",
+  "backupImportBody": "Restore progress from a file you exported earlier. This replaces your current progress.",
+  "wordListEmptyTitle": "No words here yet",
+  "wordListEmptyBody": "Words you practice will appear here.",
+  "mockQuestionGrid": "All questions",
+  "mockLastScore": "Last score {percent}%",
+  "@mockLastScore": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "examSimulator": "Timed practice simulator",
+  "examSimulatorSub": "Timed conditions, no hints",
+  "examDayMode": "Focus mode",
+  "examDayModeSub": "Focused review and a full mock",
+  "examDayChecklist": "Before you go",
+  "strongTopics": "Your strongest topics",
+  "weakTopics": "Topics to review",
+  "readinessTitle": "Readiness",
+  "readinessStrong": "Strong preparation",
+  "readinessKeepPracticing": "Keep practicing",
+  "readinessMorePractice": "More preparation recommended",
+  "readinessDisclaimer": "An app-generated indicator based on your practice. Not a prediction of passing.",
+  "skillsModuleTitle": "IELTS सीपहरू",
+  "skillsTodayTitle": "आजको सीप अभ्यास",
+  "skillsWordsOf": "{learned} of {total} words",
+  "@skillsWordsOf": {
+    "placeholders": {
+      "learned": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "skillsMastered": "Mastered",
+  "skillsLearning": "Learning",
+  "skillsCategories": "Categories",
+  "modeFlashcards": "Flashcards",
+  "modeFlashcardsSub": "Reveal and rate yourself",
+  "modeQuiz": "Vocabulary quiz",
+  "modeQuizSub": "Multiple choice, both directions",
+  "modeListening": "Listening",
+  "modeListeningSub": "Hear it, then choose",
+  "modeSpelling": "Spelling",
+  "modeSpellingSub": "Type what you hear",
+  "modePhrases": "Phrases",
+  "modePhrasesSub": "उच्च Band का IELTS वाक्य र वाक्यांश",
+  "modeMyWords": "My words",
+  "modeDifficult": "Words to review",
+  "modeSmartReview": "Smart review",
+  "modeSmartReviewSub": "Due words first",
+  "wordPronunciation": "Pronunciation",
+  "wordExample": "Example",
+  "wordListen": "Listen",
+  "wordSave": "Save word",
+  "wordSaved": "Saved",
+  "wordMastery": "Mastery",
+  "wordPractice": "Practice this word",
+  "masteryUnseen": "New",
+  "masteryLearning": "Learning",
+  "masteryFamiliar": "Familiar",
+  "masteryStrong": "Strong",
+  "masteryMastered": "Mastered",
+  "flashcardShowAnswer": "Show answer",
+  "flashcardKnow": "I know this",
+  "flashcardDontKnow": "Not yet",
+  "flashcardDirection": "Direction",
+  "quizPrompt": "What does \"{word}\" mean?",
+  "@quizPrompt": {
+    "placeholders": {
+      "word": {
+        "type": "String"
+      }
+    }
+  },
+  "quizPromptReverse": "\"{word}\" को सही अंग्रेजी शब्द कुन हो?",
+  "@quizPromptReverse": {
+    "placeholders": {
+      "word": {
+        "type": "String"
+      }
+    }
+  },
+  "listeningPrompt": "What did you hear?",
+  "listeningReplay": "Play again",
+  "spellingPrompt": "Type what you hear",
+  "spellingCorrectIs": "Correct spelling: {word}",
+  "@spellingCorrectIs": {
+    "placeholders": {
+      "word": {
+        "type": "String"
+      }
+    }
+  },
+  "spellingCheck": "Check",
+  "pronunciationCaveat": "Pronunciation hints are approximate. Audio is the best guide.",
+  "searchSkillsHint": "अंग्रेजी वा नेपाली खोज्नुहोस्",
+  "searchQuestionsHint": "Search questions",
+  "statsTitle": "तथ्यांक",
+  "statsOverallAccuracy": "Overall accuracy",
+  "statsQuestionsAnswered": "Questions answered",
+  "statsMockExams": "Mock tests",
+  "statsBestScore": "Best score",
+  "statsAverageScore": "Average score",
+  "statsStudyDays": "Study days",
+  "statsCurrentStreak": "Current streak",
+  "statsLongestStreak": "Longest streak",
+  "statsTopicPerformance": "Topic performance",
+  "statsFocusTopics": "Focus on these topics",
+  "statsVocabulary": "सीप र शब्दभण्डार प्रगति",
+  "statsVocabDetailTitle": "Vocabulary progress",
+  "statsVocabLearned": "Learned",
+  "statsVocabMastered": "Mastered",
+  "statsVocabLearning": "Still learning",
+  "statsVocabAccuracy": "Flashcard accuracy",
+  "statsVocabFocus": "Focus on {category} vocabulary",
+  "@statsVocabFocus": {
+    "placeholders": {
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "statsVocabCategories": "By category",
+  "statsAchievements": "Achievements",
+  "statsHistory": "Session history",
+  "statsAdvancedLocked": "Advanced statistics are part of Premium",
+  "weeklySummaryTitle": "This week",
+  "monthlySummaryTitle": "This month",
+  "summaryQuestions": "Questions",
+  "summaryStudyDays": "Study days",
+  "summaryImprovement": "Accuracy improved by {percent}%",
+  "@summaryImprovement": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "summaryDecline": "Accuracy is {percent}% lower than last period",
+  "@summaryDecline": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "summarySteady": "Your accuracy is holding steady.",
+  "achievementsTitle": "Achievements",
+  "achievementFirstPractice": "First practice",
+  "achievementFirstPracticeDesc": "Complete your first practice session",
+  "achievement100Questions": "100 questions",
+  "achievement100QuestionsDesc": "Answer 100 questions",
+  "achievement500Questions": "500 questions",
+  "achievement500QuestionsDesc": "Answer 500 questions",
+  "achievementFirstMock": "First mock exam",
+  "achievementFirstMockDesc": "Complete a full mock exam",
+  "achievementPerfectScore": "Perfect score",
+  "achievementPerfectScoreDesc": "Finish a session with 100%",
+  "achievementStreak7": "7 day streak",
+  "achievementStreak7Desc": "Practice seven days in a row",
+  "achievementStreak30": "30 day streak",
+  "achievementStreak30Desc": "Practice thirty days in a row",
+  "achievementTopicMaster": "Topic master",
+  "achievementTopicMasterDesc": "Reach 90% in any topic",
+  "achievementExamReady": "Exam ready",
+  "achievementExamReadyDesc": "Reach the readiness threshold",
+  "achievementLocked": "Locked",
+  "countdownTitle": "तपाईंको IELTS लक्ष्य",
+  "countdownDaysLabel": "दिन बाँकी (लक्ष्य)",
+  "countdownUnconfirmed": "The official date is not confirmed yet.",
+  "countdownSetTarget": "Set your target date",
+  "countdownTargetLabel": "Your target date",
+  "planRecommendation": "Your target needs about {count} questions per day",
+  "@planRecommendation": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "planQuestionsRemaining": "{count} questions remaining",
+  "@planQuestionsRemaining": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsTitle": "सेटिङ",
+  "settingsPreparation": "Preparation",
+  "settingsLanguageSection": "Language",
+  "settingsAppearance": "Appearance",
+  "settingsNotifications": "Notifications",
+  "settingsSoundFeedback": "Sound & feedback",
+  "settingsPremiumSection": "Premium",
+  "settingsData": "Your data",
+  "settingsAboutSection": "About",
+  "settingsUiLanguage": "एपको भाषा",
+  "settingsQuestionLanguage": "व्याख्या भाषा",
+  "settingsTheme": "Theme",
+  "themeSystem": "System",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "settingsDailyGoal": "Daily goal",
+  "dailyGoalQuestions": "{count} questions per day",
+  "@dailyGoalQuestions": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dailyGoalRecommended": "Recommended",
+  "settingsTargetDate": "लक्ष्य मिति",
+  "settingsTargetDateNone": "Not set",
+  "settingsFastMode": "Fast mode",
+  "settingsFastModeSub": "Shorter feedback between questions",
+  "settingsBilingual": "नेपाली र अंग्रेजी सँगै देखाउनुहोस्",
+  "settingsNotificationsOn": "Daily reminder",
+  "settingsNotificationTime": "Reminder time",
+  "settingsFrequency": "Frequency",
+  "frequencyDaily": "Every day",
+  "frequencyWeekdays": "Weekdays",
+  "frequencyCustom": "Custom",
+  "frequencyOff": "Off",
+  "settingsSounds": "Sounds",
+  "settingsHaptics": "Haptic feedback",
+  "settingsAutoplayAudio": "Autoplay question audio",
+  "settingsPremiumStatusFree": "Free version",
+  "settingsPremiumStatusPremium": "Premium — lifetime",
+  "settingsRestore": "Restore purchase",
+  "settingsExport": "Export progress",
+  "settingsImport": "Import progress",
+  "settingsExportNote": "Your progress stays on this device and contains no personal data.",
+  "settingsReset": "Reset progress",
+  "settingsResetTitle": "Reset all progress?",
+  "settingsResetBody": "This permanently removes your local study progress. Study content is not affected.",
+  "settingsAbout": "About this app",
+  "settingsSources": "Sources",
+  "settingsPrivacy": "Privacy policy",
+  "settingsTerms": "Terms of use",
+  "settingsSupport": "Support",
+  "settingsAppVersion": "App version",
+  "settingsContentVersion": "Content version",
+  "paywallTitleBrowse": "Unlock your full preparation",
+  "paywallTitleLimit": "You've completed your free preparation",
+  "paywallSubtitle": "Continue with everything unlocked.",
+  "benefitQuestions": "1,000+ practice questions",
+  "benefitMocks": "असीमित मोक टेस्ट",
+  "benefitTopics": "Every topic",
+  "benefitSkills": "पूर्ण IELTS सीप र शब्दभण्डार",
+  "benefitStats": "Advanced statistics",
+  "benefitSmart": "Smart practice",
+  "benefitSimulator": "Timed simulator",
+  "benefitNoAds": "No advertisements",
+  "benefitUpdates": "Future content updates",
+  "paywallPriceNote": "One-time purchase · Lifetime access",
+  "paywallUnlock": "Unlock for {price}",
+  "@paywallUnlock": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "paywallMaybeLater": "Maybe later",
+  "paywallRestore": "Restore purchase",
+  "purchaseFailed": "The purchase didn't complete. You have not been charged.",
+  "purchaseSuccess": "Premium unlocked. Thank you.",
+  "premiumBadge": "Premium",
+  "studyGuideTitle": "Study guide",
+  "studyGuideNote": "Short summaries for practice only. Always verify facts on official public websites.",
+  "aboutTitle": "About",
+  "aboutIndependent": "यो स्वतन्त्र IELTS तयारी एप हो। British Council, IDP वा Cambridge English सँग सम्बन्धित छैन।",
+  "aboutContentKinds": "प्रश्नहरू IELTS Academic र General Training का स्वतन्त्र अभ्यास सामग्री हुन्, आधिकारिक परीक्षा प्रश्न होइनन्।",
+  "aboutReadiness": "The readiness indicator is generated by this app from your practice history. It is not an official prediction of passing.",
+  "disclaimerTitle": "स्वतन्त्र अभ्यास सामग्री",
+  "disclaimerBody": "IELTS Learning 2027 स्वतन्त्र परीक्षा तयारी एप हो। अभ्यास प्रश्नहरू शैक्षिक सामग्री हुन्, British Council, IDP वा Cambridge का आधिकारिक परीक्षा होइनन्। आधिकारिक नियम ielts.org मा हेर्नुहोस्।",
+  "disclaimerBanner": "अंग्रेजी र नेपाली व्याख्यासहितको स्वतन्त्र IELTS तयारी एप।",
+  "disclaimerContinue": "मैले बुझें",
+  "settingsEarlyAccess": "Full access · early access",
+  "settingsEarlyAccessSub": "All features unlocked during the free early-access launch.",
+  "errorGeneric": "Something went wrong.",
+  "errorContentLoad": "We couldn't load the study content.",
+  "offlineNotice": "You're offline. Everything except ads still works.",
+  "audioUnavailable": "Audio isn't available for this item.",
+  "filterAll": "All",
+  "filterWeak": "Weak areas",
+  "filterUnseen": "Not seen yet",
+  "filterBookmarked": "Saved",
+  "filterIncorrect": "Previously wrong",
+  "difficultyEasy": "Easy",
+  "difficultyMedium": "Medium",
+  "difficultyHard": "Hard",
+  "difficultyVeryHard": "Very hard",
+  "notificationChannelName": "Study reminders",
+  "notificationChannelDescription": "IELTS अभ्यासका लागि दैनिक सम्झना",
+  "notificationDailyTitle": "Time to practise",
+  "notificationDailyBody": "A few questions today keeps you on track.",
+  "notificationPermissionDeniedTitle": "Notifications are off",
+  "notificationPermissionDeniedBody": "Enable notifications in your device Settings to receive study reminders.",
+  "settingsStudyDays": "Study days",
+  "sessionEmptyDeckTitle": "Nothing to practise yet",
+  "sessionEmptyDeckBody": "Answer more questions or try a different practice mode.",
+  "weekdayMonday": "Monday",
+  "weekdayTuesday": "Tuesday",
+  "weekdayWednesday": "Wednesday",
+  "weekdayThursday": "Thursday",
+  "weekdayFriday": "Friday",
+  "weekdaySaturday": "Saturday",
+  "weekdaySunday": "Sunday",
+  "settingsPrivacyBody": "यो एपले तपाईंको प्रगति उपकरणमै स्थानीय रूपमा राख्छ। खाता चाहिँदैन।\n\nगोपनीयता: https://kripas1369.github.io/ielts-learning-2027-legal/privacy.html\nसम्पर्क: kripask50@gmail.com",
+  "settingsTermsBody": "यो स्वतन्त्र अध्ययन उपकरण हो। सामग्री अभ्यासका लागि मात्र।\n\nसर्तहरू: https://kripas1369.github.io/ielts-learning-2027-legal/terms.html\nसम्पर्क: kripask50@gmail.com",
+  "practiceTitle": "अभ्यास",
+  "artTitle": "Der, die, das",
+  "artModePractice": "Practice",
+  "artModeTimed": "Timed (60 s)",
+  "artModeWeak": "Weak words",
+  "artModeSub": "Choose the article for each noun",
+  "artPrompt": "Which article?",
+  "artCorrect": "Correct!",
+  "artWrong": "Not quite. It is {article}.",
+  "@artWrong": {
+    "placeholders": {
+      "article": {
+        "type": "String"
+      }
+    }
+  },
+  "artNext": "Next",
+  "artScore": "{correct} of {answered} correct",
+  "@artScore": {
+    "placeholders": {
+      "correct": {
+        "type": "int"
+      },
+      "answered": {
+        "type": "int"
+      }
+    }
+  },
+  "artStreak": "Streak: {count}",
+  "@artStreak": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "artTimeLeft": "{seconds} s left",
+  "@artTimeLeft": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "artFinishTitle": "Round complete",
+  "artTimeUp": "Time is up",
+  "artBestStreak": "Best streak: {count}",
+  "@artBestStreak": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "artNothingToDrill": "No nouns to drill yet. Answer more vocabulary first.",
+  "artDrillAgain": "Drill again",
+  "artStart": "Start",
+  "courseTitle": "IELTS Band कोर्सहरू",
+  "courseSub": "Units open in order. Pass each unit to unlock the next; each level opens when the one before is complete.",
+  "courseUnitOf": "Unit {number}",
+  "@courseUnitOf": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "courseLockedHint": "Pass the previous unit first",
+  "courseNotStarted": "Not started",
+  "courseBest": "Best {percent}%",
+  "@courseBest": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "coursePassedBadge": "Passed",
+  "courseLearn": "You will learn",
+  "courseGrammar": "Grammar",
+  "courseExercises": "Exercises ({count})",
+  "@courseExercises": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "courseStartExercises": "Start exercises",
+  "courseQuestionOf": "Question {current} of {total}",
+  "@courseQuestionOf": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "courseResultPassed": "Unit passed!",
+  "courseResultFailed": "Not yet. You need {pass}% to pass.",
+  "@courseResultFailed": {
+    "placeholders": {
+      "pass": {
+        "type": "int"
+      }
+    }
+  },
+  "courseScore": "You scored {percent}%",
+  "@courseScore": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "courseRetry": "Try again",
+  "courseNextUnit": "Next unit",
+  "courseBackToCourse": "Back to course",
+  "courseBuilderLink": "Practise word order",
+  "courseExplain": "Explanation",
+  "sbTitle": "Sentence builder",
+  "sbInstruction": "Tap the words in the correct order.",
+  "sbMeaning": "Meaning",
+  "sbCheck": "Check",
+  "sbClear": "Clear",
+  "sbNext": "Next sentence",
+  "sbCorrect": "Correct word order!",
+  "sbWrong": "Not quite. The correct order is shown above.",
+  "sbRoundScore": "{correct} of {total} correct",
+  "@sbRoundScore": {
+    "placeholders": {
+      "correct": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "sbDone": "Round complete",
+  "sbEmpty": "No sentences yet.",
+  "sbPracticeAgain": "Practise again",
+  "hubCourses": "IELTS Band कोर्सहरू",
+  "hubCoursesSub": "Twelve units with grammar and exercises",
+  "hubArticles": "Der, die, das trainer",
+  "hubArticlesSub": "Learn each noun's gender",
+  "hubBuilder": "Sentence builder",
+  "hubBuilderSub": "Put the words in the right order",
+  "courseEmpty": "No course content yet.",
+  "courseSeeResult": "See result",
+  "hubListening": "Listening lab",
+  "hubListeningSub": "Dialogues at normal and slow speed, with quizzes",
+  "listenTitle": "Listening lab",
+  "listenSub": "IELTS Listening संवाद र व्याख्यान। सामान्य वा सुस्त गतिमा सुनेर प्रश्नको उत्तर दिनुहोस्।",
+  "listenEmpty": "No listening scenarios yet.",
+  "listenListenTitle": "Listen",
+  "listenLineNormal": "Play line",
+  "listenLineSlow": "Play line slowly",
+  "listenShowTranscript": "Show transcript",
+  "listenHideTranscript": "Hide transcript",
+  "listenQuestionTitle": "Understanding",
+  "listenBlankTitle": "Fill in the missing word",
+  "listenCorrect": "Correct!",
+  "listenWrong": "Not quite",
+  "listenAnswerWas": "The answer was: {word}",
+  "@listenAnswerWas": {
+    "placeholders": {
+      "word": {}
+    }
+  },
+  "listenResult": "{correct} of {total} correct",
+  "@listenResult": {
+    "placeholders": {
+      "correct": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "listenTryAgain": "Try again",
+  "listenAllScenarios": "All scenarios",
+  "wordListenSlow": "Listen slowly",
+  "hubWriting": "Writing practice",
+  "hubWritingSub": "Letters checked by rules: greeting, length, register",
+  "hubSpeaking": "Speaking practice",
+  "hubSpeakingSub": "Say a sentence aloud and see which words were heard",
+  "todayTitle": "Today",
+  "todayLevel": "Your level: {level}",
+  "@todayLevel": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "todayRevisionDue": "Review {count} words today",
+  "@todayRevisionDue": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "todayRevisionNone": "Nothing due for revision today.",
+  "todayStartRevision": "Start smart revision",
+  "todayContinue": "Continue: {title}",
+  "@todayContinue": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "todayAllUnitsDone": "Every unit is passed. Try a practice mock.",
+  "cefrProgressTitle": "Band कोर्स प्रगति",
+  "cefrHeadline": "You are working on {level}",
+  "@cefrHeadline": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "cefrAllDone": "सबै चार तह पूरा भयो",
+  "cefrLevelRow": "{level}: {passed} of {total} units passed · {accuracy}% right",
+  "@cefrLevelRow": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      },
+      "passed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "accuracy": {
+        "type": "int"
+      }
+    }
+  },
+  "cefrLevelRowNoAccuracy": "{level}: {passed} of {total} units passed",
+  "@cefrLevelRowNoAccuracy": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      },
+      "passed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "recoTitle": "Next steps",
+  "recoReview": "Review {count} due words",
+  "@recoReview": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "recoPractice": "Practise {topic} ({accuracy}% right)",
+  "@recoPractice": {
+    "placeholders": {
+      "topic": {
+        "type": "String"
+      },
+      "accuracy": {
+        "type": "int"
+      }
+    }
+  },
+  "recoUnit": "Continue {unit}",
+  "@recoUnit": {
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "recoWriting": "Write a short letter",
+  "recoSpeaking": "Practise speaking aloud",
+  "courseLockedCourse": "Finish the previous course to unlock this one.",
+  "mockLevelSection": "{level} practice mocks",
+  "@mockLevelSection": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "writingTitle": "Writing practice",
+  "writingSub": "Write a short letter. Rules check the greeting, closing, length, topic words and register.",
+  "writingLevelSection": "{level} letters",
+  "@writingLevelSection": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "writingPlaceholder": "Write your letter here…",
+  "writingCheck": "Check my letter",
+  "writingShowModel": "Show model answer",
+  "writingHideModel": "Hide model answer",
+  "writingWordCount": "{count} words (aim for {min}–{max})",
+  "@writingWordCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "writingPassed": "Your letter meets every rule.",
+  "writingIssuesTitle": "To improve",
+  "writingIssueGreeting": "Start with a greeting, for example: {options}",
+  "@writingIssueGreeting": {
+    "placeholders": {
+      "options": {
+        "type": "String"
+      }
+    }
+  },
+  "writingIssueClosing": "End with a closing, for example: {options}",
+  "@writingIssueClosing": {
+    "placeholders": {
+      "options": {
+        "type": "String"
+      }
+    }
+  },
+  "writingIssueShort": "Write at least {count} words.",
+  "@writingIssueShort": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "writingIssueLong": "Keep it to {count} words or fewer.",
+  "@writingIssueLong": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "writingIssueKeywords": "Use at least one of these words: {options}",
+  "@writingIssueKeywords": {
+    "placeholders": {
+      "options": {
+        "type": "String"
+      }
+    }
+  },
+  "writingIssueConnector": "Use at least {count} linking word, for example: {options}",
+  "@writingIssueConnector": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "options": {
+        "type": "String"
+      }
+    }
+  },
+  "writingIssueFormal": "Use the formal form (Sie / Ihnen), not du.",
+  "writingIssueInformal": "Use the informal form (du), not Sie.",
+  "writingModelTitle": "Model answer",
+  "speakingTitle": "Speaking practice",
+  "speakingSub": "सुन्नुहोस्, अंग्रेजीमा बोल्नुहोस् र कुन शब्द सुनिए हेर्नुहोस्। अफलाइन अंग्रेजी पहिचान उपलब्ध हुँदा काम गर्छ।",
+  "speakingListen": "Listen",
+  "speakingListenSlow": "Listen slowly",
+  "speakingStart": "Speak now",
+  "speakingStop": "Stop",
+  "speakingListening": "सुन्दैछ… अंग्रेजीमा बोल्नुहोस्",
+  "speakingUnavailable": "Speech recognition is not available here. Type what you said below instead.",
+  "speakingTypeLabel": "Or type what you said",
+  "speakingCheckTyped": "Check typed text",
+  "speakingResult": "{percent}% of the words were heard",
+  "@speakingResult": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "speakingPerfect": "Perfect. Every word was heard.",
+  "speakingMissed": "Missed: {words}",
+  "@speakingMissed": {
+    "placeholders": {
+      "words": {
+        "type": "String"
+      }
+    }
+  },
+  "speakingExtra": "Extra words heard: {words}",
+  "@speakingExtra": {
+    "placeholders": {
+      "words": {
+        "type": "String"
+      }
+    }
+  },
+  "speakingHeard": "You said: {text}",
+  "@speakingHeard": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "speakingNext": "Next sentence",
+  "speakingNone": "No sentences available yet.",
+  "writingFormalTag": "Formal · Sie",
+  "writingInformalTag": "Informal · du"
+}

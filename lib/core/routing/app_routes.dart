@@ -1,0 +1,41 @@
+/// Central route paths for [GoRouter]. Keep in sync with `design/navigation.md`.
+abstract final class AppRoutes {
+  static const onboarding = '/onboarding';
+  static const home = '/home';
+  static const homeCountdown = '/home/countdown';
+  static const practice = '/practice';
+  static const practiceTopics = '/practice/topics';
+  static const practiceMistakes = '/practice/mistakes';
+  static const practiceSaved = '/practice/saved';
+  static const practiceSearch = '/practice/search';
+  static const session = '/session';
+  static const sessionResult = '/session/result';
+  static const questionDetail = '/practice/question';
+  static const studyGuide = '/study-guide';
+  static const studyGuideArticle = '/study-guide/article';
+  static const stats = '/stats';
+  static const statsHistory = '/stats/history';
+  static const statsAchievements = '/stats/achievements';
+  static const statsVocabulary = '/stats/vocabulary';
+  static const statsTopic = '/stats/topic';
+  static const settings = '/settings';
+  static const settingsNotifications = '/settings/notifications';
+  static const settingsBackup = '/settings/backup';
+  static const settingsAbout = '/settings/about';
+  static const settingsSources = '/settings/sources';
+  static const settingsPrivacy = '/settings/privacy';
+  static const settingsTerms = '/settings/terms';
+  static const mockIntro = '/mock/intro';
+  static const premium = '/premium';
+  static const skillsSession = '/skills/session';
+  static const skillsResult = '/skills/result';
+  static const skillsPhrases = '/skills/phrases';
+  static const skillsWords = '/skills/words';
+  static const skillsCourses = '/skills/courses';
+  static const skillsBuilder = '/skills/builder';
+  static const skillsListening = '/skills/listening';
+  static const skillsWriting = '/skills/writing';
+  static const skillsSpeaking = '/skills/speaking';
+  static const books = '/books';
+  static const sessionReview = '/session/review';
+}

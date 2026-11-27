@@ -1,0 +1,143 @@
+{
+  "articles": [
+    {
+      "id": "guide_format",
+      "topicId": "reading_tfng",
+      "title": "IELTS format at a glance",
+      "summary": "Four sections: Listening (30 min), Reading (60 min), Writing (60 min), Speaking (11-14 min). Total 2 h 45 min.",
+      "body": [
+        "Listening has 40 questions across four recordings. You hear each recording once.",
+        "Reading has 40 questions. Academic and General Training share the same scale but differ in text type.",
+        "Writing has two tasks. Task 1 needs at least 150 words; Task 2 needs at least 250 words.",
+        "Speaking has three parts: an introduction, a two-minute long turn with preparation time, and a discussion."
+      ],
+      "sourceTitle": "British Council / IELTS.org format summary",
+      "level": "b1"
+    },
+    {
+      "id": "guide_scoring",
+      "topicId": "reading_tfng",
+      "title": "How band scores work",
+      "summary": "Each section gets a band from 0 to 9. The overall band is the average of the four, rounded to the nearest half band.",
+      "body": [
+        "Listening and Reading: each correct answer is one mark out of 40, converted to a band.",
+        "Writing and Speaking: four criteria each, scored by examiners.",
+        "Task 2 counts for more than Task 1 in Writing."
+      ],
+      "sourceTitle": "IELTS.org scoring guide",
+      "level": "b1"
+    },
+    {
+      "id": "guide_tfng",
+      "topicId": "reading_tfng",
+      "title": "True, False, Not Given: the key difference",
+      "summary": "False means the statement contradicts the text. Not Given means the text does not say either way.",
+      "body": [
+        "Find the matching sentence in the passage before you decide.",
+        "Do not use what you already know about the topic.",
+        "Words such as 'all', 'always' or 'caused' often make a statement stronger than the text, which points to Not Given."
+      ],
+      "sourceTitle": "IELTS.org Reading format",
+      "level": "b1"
+    },
+    {
+      "id": "guide_task2",
+      "topicId": "grammar_cohesion",
+      "title": "Writing Task 2 structure",
+      "summary": "Introduction, two or three body paragraphs with one main idea each, and a short conclusion.",
+      "body": [
+        "State your position clearly in the introduction.",
+        "Support each body paragraph with an explanation and an example.",
+        "Use linking words for contrast, cause and addition, but do not overuse them."
+      ],
+      "sourceTitle": "IELTS.org Writing criteria",
+      "level": "b2"
+    },
+    {
+      "id": "guide_official_resources",
+      "topicId": "reading_tfng",
+      "title": "Free official IELTS resources online",
+      "summary": "Trusted websites for free sample tests, band descriptors, and daily English practice.",
+      "level": "b1",
+      "body": [
+        "IELTS.org (ielts.org/about-the-test/sample-test-questions) — official free Reading, Listening, Writing, and Speaking sample papers.",
+        "British Council Take IELTS (takeielts.britishcouncil.org/take-ielts/prepare/free-ielts-english-practice-tests) — free practice tests and band score calculators.",
+        "IDP IELTS Prepare (ielts.idp.com/prepare) — official Academic & General Training preparation articles and videos.",
+        "Cambridge English (cambridgeenglish.org/exams-and-tests/ielts/preparation) — official exam format guides and sample tasks.",
+        "BBC Learning English (bbc.co.uk/learningenglish) — free daily British English listening and academic vocabulary."
+      ]
+    },
+    {
+      "id": "guide_reading_timing",
+      "topicId": "reading_tfng",
+      "title": "IELTS Reading 60-minute timing plan",
+      "summary": "How to finish all 40 questions without rushing Passage 3.",
+      "body": [
+        "Aim for 17 minutes on Passage 1, 20 minutes on Passage 2, and 23 minutes on Passage 3 (which is usually the hardest).",
+        "Never spend more than 90 seconds stuck on one question — mark your best guess and move on.",
+        "Remember there is no extra transfer time in Reading: write answers directly on the answer sheet or screen.",
+        "For True / False / Not Given, check whether the passage actually contradicts the claim (False) or simply omits it (Not Given)."
+      ],
+      "sourceTitle": "IELTS Learning 2027 Reading Strategy",
+      "level": "b1"
+    },
+    {
+      "id": "guide_speaking_cuecard",
+      "topicId": "vocab_academic",
+      "title": "Speaking Part 2: 1-minute note method",
+      "summary": "Speak smoothly for a full 2 minutes without running out of ideas.",
+      "body": [
+        "Divide your 1-minute notes into 4 quick boxes: Context (who/where), Details (2–3 specifics), Feelings/Impact, and Future/Reflection.",
+        "Write keywords only — never full sentences — so you keep eye contact and natural rhythm.",
+        "Use signposting phrases like 'What stood out most to me was...' and 'Looking back on it now...'.",
+        "If you finish a bullet point early, add a concrete short story or comparison to reach the full 2 minutes comfortably."
+      ],
+      "sourceTitle": "IELTS Learning 2027 Speaking Guide",
+      "level": "b2"
+    },
+    {
+      "id": "guide_more_free_sites",
+      "topicId": "grammar_cohesion",
+      "title": "More free IELTS study tools on the web",
+      "summary": "Extra free websites for pronunciation, collocations, writing feedback, and listening.",
+      "body": [
+        "IELTS Liz (ieltsliz.com) — clear free lessons for Task 1 charts, Task 2 essays, and Speaking Part 1–3 topics.",
+        "IELTS Advantage (ieltsadvantage.com) — in-depth Band 7–9 essay structure guides and vocabulary lists.",
+        "YouGlish (youglish.com) — hear any English word pronounced in real British, Australian, or US videos.",
+        "Cambridge Dictionary (dictionary.cambridge.org) — free British & US audio pronunciation, CEFR tags, and real example sentences.",
+        "British Council LearnEnglish Podcasts (learnenglish.britishcouncil.org/general-english/audio-series/podcasts) — free natural British English dialogues."
+      ],
+      "sourceTitle": "Curated free online IELTS resources",
+      "level": "b1"
+    },
+    {
+      "id": "guide_task2_blueprint",
+      "topicId": "grammar_cohesion",
+      "title": "Band 7+ Writing Task 2 essay blueprint",
+      "summary": "A reliable 4-paragraph structure that hits all four IELTS criteria.",
+      "body": [
+        "Paragraph 1 (Introduction, 2–3 sentences): Paraphrase the prompt + state a clear thesis/position.",
+        "Paragraph 2 (Body 1, 4–5 sentences): Topic sentence -> Explanation -> Concrete example -> Link back.",
+        "Paragraph 3 (Body 2, 4–5 sentences): Second main point (or counter-argument + rebuttal) with a specific example.",
+        "Paragraph 4 (Conclusion, 2 sentences): Restate your thesis in fresh words; never introduce brand-new arguments.",
+        "Leave 3–4 minutes at the end to fix subject-verb agreement, articles (a/an/the), and spelling."
+      ],
+      "sourceTitle": "IELTS Learning 2027 Writing Guide",
+      "level": "b2"
+    },
+    {
+      "id": "guide_listening_traps",
+      "topicId": "reading_tfng",
+      "title": "Listening traps: distractors & spelling",
+      "summary": "Avoid the 4 most common mistakes that cost Band 7+ in Listening.",
+      "body": [
+        "Self-corrections: Wait until the speaker finishes the thought ('We booked Friday—oh sorry, Saturday morning').",
+        "Word limits: Check 'ONE WORD ONLY' vs 'NO MORE THAN TWO WORDS AND/OR A NUMBER' before every section.",
+        "Plurals & numbers: Listen closely for '-s' endings, '-teen' vs '-ty' (15 vs 50), and double letters in spelled names.",
+        "Stay calm if you miss one answer — move immediately to the next question so you don't lose a whole section."
+      ],
+      "sourceTitle": "IELTS Learning 2027 Listening Guide",
+      "level": "b1"
+    }
+  ]
+}
