@@ -11,8 +11,8 @@ abstract final class AppInfo {
   static const brandNameNepali = 'IELTS सिकाइ २०२७';
   static const taglineNepali = 'IELTS तयारी, नेपालीमै बुझ्नुहोस्।';
   static const taglineEnglish = 'Prepare for IELTS. Band by band.';
-  static const playStoreTitle = 'IELTS Learning 2027: Academic & GT';
-  static const appStoreName = 'IELTS Learning 2027';
+  static const playStoreTitle = 'IELTS Prep 2027: Academic & GT';
+  static const appStoreName = 'IELTS Prep 2027';
   static const privacyPolicyUrl =
       'https://kripas1369.github.io/ielts-learning-2027-legal/privacy.html';
   static const termsUrl =
